@@ -1,214 +1,496 @@
-<div align="center">
+&#x20;\<div align="center">
 
-<a href="https://github.com/Chukwuemeka-Peter-Eze">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0f172a,70:0369a1,100:0ea5e9&height=220&section=header&text=CHUKWUEMEKA%20PETER%20EZE&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=CLOUD%20%E2%80%A2%20DEVOPS%20%E2%80%A2%20DEVSECOPS%20ENGINEER&descAlignY=57&descSize=18&animation=fadeIn" width="100%" />
-</a>
+\<a href="[https://github.com/Chukwuemeka-Peter-Eze](https://github.com/Chukwuemeka-Peter-Eze)">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0f172a,70:075985,100:06b6d4&height=240&section=header&text=CHUKWUEMEKA%20PETER%20EZE&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=CLOUD%20ENGINEERING%20%7C%20DEVOPS%20%7C%20DEVSECOPS%20%7C%20PLATFORM%20ENGINEERING&descAlignY=56&descSize=15&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,35:0f172a,70:075985,100:06b6d4\&height=240\&section=header\&text=CHUKWUEMEKA%20PETER%20EZE\&fontSize=42\&fontColor=ffffff\&fontAlignY=35\&desc=CLOUD%20ENGINEERING%20%7C%20DEVOPS%20%7C%20DEVSECOPS%20%7C%20PLATFORM%20ENGINEERING\&descAlignY=56\&descSize=15\&animation=fadeIn)" width="100%" /> \</a>
 
-<a href="https://github.com/Chukwuemeka-Peter-Eze">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=900&lines=Cloud+%26+DevOps+Engineer;AWS+%7C+Kubernetes+%7C+Terraform+%7C+Docker;Infrastructure+as+Code+%7C+CI%2FCD+%7C+DevSecOps;Designing+secure%2C+automated%2C+observable+systems" alt="Typing animation" />
-</a>
+# Building Infrastructure. Automating Operations. Engineering Reliability.
 
-<br/>
+**Cloud & DevOps Engineer | Cloud Security | Infrastructure Automation | Platform Engineering**
 
-<img src="https://komarev.com/ghpvc/?username=Chukwuemeka-Peter-Eze&label=PROFILE%20VIEWS&color=0EA5E9&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/Chukwuemeka-Peter-Eze?label=FOLLOWERS&style=for-the-badge&color=0EA5E9" />
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FChukwuemeka-Peter-Eze&label=Public%20Repositories&query=%24.public_repos&color=0EA5E9&style=for-the-badge" />
-<img src="https://img.shields.io/badge/OPEN%20TO-Platform%20Engineering%20%C2%B7%20SRE%20%C2%B7%20DevOps%20%C2%B7%20DevSecOps%20Roles-0EA5E9?style=for-the-badge" />
+I design, build and document cloud infrastructure and automation solutions with a focus on security, scalability, reliability and operational excellence.
 
-</div>
+\<a href="[https://github.com/Chukwuemeka-Peter-Eze](https://github.com/Chukwuemeka-Peter-Eze)">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Cloud+Infrastructure+%26+Architecture;Infrastructure+as+Code+%26+Automation;Containers+%26+Kubernetes+Orchestration;CI%2FCD+%26+DevSecOps;Observability+%26+Reliability+Engineering;Building+Toward+Platform+Engineering](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=17\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=850\&lines=Cloud+Infrastructure+%26+Architecture;Infrastructure+as+Code+%26+Automation;Containers+%26+Kubernetes+Orchestration;CI%2FCD+%26+DevSecOps;Observability+%26+Reliability+Engineering;Building+Toward+Platform+Engineering)" alt="Engineering focus" />
+\</a>
 
-<div align="center">
+\<br/>
 
-**[About](#about)** · **[Philosophy](#engineering-philosophy)** · **[Portfolio](#portfolio-snapshot)** · **[Projects](#featured-work)** · **[Stack](#tech-stack)** · **[Certifications](#certifications)** · **[Vision](#where-im-headed)** · **[Connect](#connect)**
+\<a href="[https://github.com/Chukwuemeka-Peter-Eze](https://github.com/Chukwuemeka-Peter-Eze)">   \<img src="[https://komarev.com/ghpvc/?username=Chukwuemeka-Peter-Eze&label=PROFILE%20VIEWS&color=0891b2&style=for-the-badge](https://komarev.com/ghpvc/?username=Chukwuemeka-Peter-Eze\&label=PROFILE%20VIEWS\&color=0891b2\&style=for-the-badge)" /> \</a> \<a href="[https://github.com/Chukwuemeka-Peter-Eze?tab=followers](https://github.com/Chukwuemeka-Peter-Eze?tab=followers)">   \<img src="[https://img.shields.io/github/followers/Chukwuemeka-Peter-Eze?label=FOLLOWERS&style=for-the-badge&color=0891b2](https://img.shields.io/github/followers/Chukwuemeka-Peter-Eze?label=FOLLOWERS\&style=for-the-badge\&color=0891b2)" /> \</a> \<a href="[https://github.com/Chukwuemeka-Peter-Eze?tab=repositories](https://github.com/Chukwuemeka-Peter-Eze?tab=repositories)">   \<img src="[https://img.shields.io/badge/FOCUS-Cloud%20%26%20Platform%20Engineering-0891b2?style=for-the-badge](https://img.shields.io/badge/FOCUS-Cloud%20%26%20Platform%20Engineering-0891b2?style=for-the-badge)" /> \</a> \<a href="mailto\:Chukwuemekapetereze\@proton.me">   \<img src="[https://img.shields.io/badge/OPEN%20TO-Professional%20Opportunities-0891b2?style=for-the-badge](https://img.shields.io/badge/OPEN%20TO-Professional%20Opportunities-0891b2?style=for-the-badge)" /> \</a>
 
-</div>
+\</div>
 
 ---
 
-## About
+\<div align="center">
 
-I build production-style cloud infrastructure (provisioning, deployment, security, and observability) as complete, independently designed systems rather than isolated exercises.
+[ABOUT](#about-me) · [CAPABILITIES](#engineering-capabilities) · [ARCHITECTURE](#engineering-lifecycle) · [PROJECTS](#flagship-engineering-projects) · [TECHNOLOGIES](#technology-ecosystem) · [STANDARDS](#engineering-standards) · [CERTIFICATIONS](#certifications--professional-development) · [CONNECT](#lets-connect)
 
-**Cloud Infrastructure → Infrastructure as Code → Containers → Kubernetes → CI/CD → Observability → DevSecOps**
-
-Every project here answers one question: not "can I use this tool," but "what does it take to run this safely, repeatably, and without me in the room."
+\</div>
 
 ---
 
-## Engineering Philosophy
+## About Me
 
-- **Automation is a trust exercise.** If a deployment only works when I'm watching it, it isn't finished.
-- **Security is a design constraint,** not a checklist item added at the end.
-- **Infrastructure should be disposable.** If I can't destroy and rebuild an environment from code alone, it isn't really "as code" yet.
-- **Observability comes before scale.** I'd rather know a system is struggling than assume it isn't.
+I am **Chukwuemeka Peter Eze**, a Cloud and DevOps engineering enthusiast focused on designing, automating, securing and operating modern infrastructure.
+
+My engineering interests span the complete infrastructure lifecycle, from cloud architecture and infrastructure provisioning to application deployment, container orchestration, security automation, monitoring and reliability engineering.
+
+I approach engineering as a systems discipline.
+
+Rather than learning technologies in isolation, I focus on understanding how different components work together to support applications, infrastructure and business operations.
+
+My work explores practical engineering scenarios involving:
+
+- Cloud infrastructure design and resource provisioning.
+- Infrastructure as Code and configuration management.
+- Containerization and Kubernetes orchestration.
+- Continuous Integration and Continuous Delivery.
+- Cloud security and DevSecOps practices.
+- Infrastructure monitoring and observability.
+- Automation, operational efficiency and reliability.
+- Scalable and maintainable infrastructure architectures.
+
+**My engineering objective:** Build infrastructure that is secure by design, automated by default, observable in operation, resilient under failure and reproducible through code.
 
 ---
 
-## Portfolio Snapshot
+## Engineering Capabilities
 
-| Metric | Value |
-|---|---|
-| Flagship hands-on projects | 6 (Terraform, Kubernetes, Jenkins/AWS, Prometheus, Ansible, ECR) |
-| Certifications | 2 (see [Certifications](#certifications)) |
-| Core tools practiced | AWS · Terraform · Docker · Kubernetes · Jenkins · Ansible · Prometheus · Grafana |
+I organize my engineering practice around interconnected infrastructure and operational disciplines.
+
+| Engineering Domain       | Areas of Focus                                                                        |
+| ------------------------ | ------------------------------------------------------------------------------------- |
+| Cloud Engineering        | Cloud architecture, compute, networking, storage, IAM, governance                     |
+| Infrastructure as Code   | Terraform, modular infrastructure, state management, provisioning                     |
+| Configuration Management | Ansible, automation, configuration consistency                                        |
+| Containerization         | Docker, image management, registries, container security                              |
+| Orchestration            | Kubernetes, workloads, services, networking, Helm                                     |
+| CI/CD Engineering        | Jenkins, GitHub Actions, pipeline automation, deployment strategies                   |
+| DevSecOps                | IAM, secrets management, vulnerability scanning, security gates                       |
+| Observability            | Prometheus, Grafana, metrics, dashboards, alerting                                    |
+| Linux & Automation       | Linux administration, Bash scripting, Python, troubleshooting                         |
+| Platform Engineering     | Developer workflows, reusable infrastructure, automation and self-service foundations |
 
 ---
 
-## Engineering Path
+## Engineering Lifecycle
+
+I think about infrastructure as a connected operating system rather than a collection of independent tools.
+
+The following represents the engineering lifecycle I use to structure my learning and practical implementations.
+
+```mermaid
+flowchart TB
+    A["01. PLAN & DESIGN<br/>Requirements · Architecture · Cost"]
+    B["02. PROVISION<br/>Cloud Infrastructure · Terraform"]
+    C["03. CONFIGURE<br/>Linux · Ansible · Networking"]
+    D["04. PACKAGE<br/>Docker · Image Registries"]
+    E["05. ORCHESTRATE<br/>Kubernetes · Helm"]
+    F["06. DELIVER<br/>CI/CD · Jenkins · GitHub Actions"]
+    G["07. SECURE<br/>IAM · Secrets · Security Scanning"]
+    H["08. OBSERVE<br/>Prometheus · Grafana · Logging"]
+    I["09. OPERATE & IMPROVE<br/>Reliability · Recovery · Optimization"]
+
+    A --> B --> C --> D --> E --> F --> G --> H --> I
+    I -. "Continuous improvement" .-> A
+
+    classDef design fill:#0f172a,stroke:#38bdf8,color:#fff
+    classDef build fill:#172554,stroke:#0ea5e9,color:#fff
+    classDef secure fill:#164e63,stroke:#22d3ee,color:#fff
+    classDef operate fill:#0f172a,stroke:#06b6d4,color:#fff
+
+    class A design
+    class B,C,D,E,F build
+    class G secure
+    class H,I operate
+```
+
+**The operating philosophy:**
+
+Learn → Design → Build → Test → Break → Troubleshoot → Secure → Automate → Document → Improve.
+
+---
+
+## Flagship Engineering Projects
+
+My repositories document hands-on implementations of cloud, DevOps and infrastructure engineering concepts.
+
+I prioritize practical implementation, reproducibility, technical documentation and understanding the engineering decisions behind each solution.
+
+### 01. Infrastructure as Code & Automation
+
+[**Terraform Complete CI/CD**](https://github.com/Chukwuemeka-Peter-Eze/Terraform-complete-cicd)
+
+Automating infrastructure provisioning and delivery through Terraform and CI/CD workflows.
+
+Focus areas:
+
+- Infrastructure as Code.
+- Reusable infrastructure definitions.
+- Environment consistency.
+- Pipeline validation and deployment automation.
+- Infrastructure lifecycle management.
+
+[**Ansible + Terraform Integration**](https://github.com/Chukwuemeka-Peter-Eze/Ansible-terraform-integration)
+
+Connecting infrastructure provisioning with configuration management to create repeatable infrastructure workflows.
+
+Focus areas:
+
+- Terraform provisioning.
+- Ansible configuration management.
+- Infrastructure orchestration.
+- Configuration consistency.
+- Automated environment preparation.
+
+### 02. Containerization & Orchestration
+
+[**Kubernetes Microservices**](https://github.com/Chukwuemeka-Peter-Eze/Kubernetes-microservices-production)
+
+Exploring the deployment and management of distributed application components using Kubernetes.
+
+Focus areas:
+
+- Kubernetes workloads and services.
+- ConfigMaps and Secrets.
+- StatefulSets.
+- Helm-based application deployment.
+- Application configuration and lifecycle management.
+
+[**AWS ECR + Docker Registry**](https://github.com/Chukwuemeka-Peter-Eze/Aws-ecr-docker-registry)
+
+Implementing container image management and registry integration using AWS Elastic Container Registry.
+
+Focus areas:
+
+- Docker image creation and tagging.
+- Amazon ECR integration.
+- IAM-based access control.
+- Image lifecycle management.
+- Container delivery workflows.
+
+### 03. CI/CD & Cloud Deployment
+
+[**AWS + Jenkins CI/CD Pipeline**](https://github.com/Chukwuemeka-Peter-Eze/Aws-jenkins-cicd-pipeline)
+
+Exploring automated application delivery through Jenkins and AWS infrastructure.
+
+Focus areas:
+
+- Continuous Integration.
+- Automated build and deployment workflows.
+- AWS integration.
+- Pipeline execution and validation.
+- Deployment consistency.
+
+### 04. Monitoring & Observability
+
+[**Prometheus Monitoring Stack**](https://github.com/Chukwuemeka-Peter-Eze/Prometheus-monitoring-stack)
+
+Building monitoring foundations for understanding infrastructure and application health.
+
+Focus areas:
+
+- Prometheus metrics collection.
+- Monitoring architecture.
+- Grafana visualization.
+- Alerting and operational visibility.
+- Infrastructure health monitoring.
+
+---
+
+## Technology Ecosystem
+
+The following technologies form the foundation of my current engineering practice.
+
+### Cloud Platforms & Infrastructure
+
+\<div align="center">
+\<img src="[https://skillicons.dev/icons?i=aws,azure,gcp,linux](https://skillicons.dev/icons?i=aws,azure,gcp,linux)" />
+\</div>
+
+### Infrastructure Automation & Configuration Management
+
+\<div align="center">
+\<img src="[https://skillicons.dev/icons?i=terraform,ansible,bash,python](https://skillicons.dev/icons?i=terraform,ansible,bash,python)" />
+\</div>
+
+### Containers & Orchestration
+
+\<div align="center"> \<img src="[https://skillicons.dev/icons?i=docker,kubernetes](https://skillicons.dev/icons?i=docker,kubernetes)" /> \</div>
+
+### CI/CD & Version Control
+
+\<div align="center">
+\<img src="[https://skillicons.dev/icons?i=jenkins,githubactions,git,github](https://skillicons.dev/icons?i=jenkins,githubactions,git,github)" />
+\</div>
+
+### Monitoring & Observability
+
+\<div align="center">
+\<img src="[https://skillicons.dev/icons?i=prometheus,grafana](https://skillicons.dev/icons?i=prometheus,grafana)" />
+\</div>
+
+### Application & Supporting Technologies
+
+\<div align="center">
+\<img src="[https://skillicons.dev/icons?i=nodejs,java,python,mysql,nginx](https://skillicons.dev/icons?i=nodejs,java,python,mysql,nginx)" />
+\</div>
+
+---
+
+## Engineering Standards
+
+I believe the difference between a working technical demonstration and a well-engineered solution lies in the decisions made around it.
+
+These are the principles that guide my implementations.
+
+### 01. Security by Design
+
+Security should influence architecture from the beginning.
+
+- Least-privilege access.
+- Identity and access management.
+- Secure secrets handling.
+- Network segmentation.
+- Container and dependency security.
+- Infrastructure and pipeline security.
+
+### 02. Everything as Code
+
+Infrastructure and operational configurations should be version-controlled, reviewable and reproducible.
+
+- Infrastructure as Code.
+- Configuration management.
+- Version-controlled deployment workflows.
+- Repeatable environment provisioning.
+- Automated validation.
+
+### 03. Reliability Engineering
+
+Systems should be designed with failure in mind.
+
+- Health checks.
+- Monitoring and alerting.
+- Backup and recovery considerations.
+- Fault isolation.
+- Deployment safety.
+- Operational troubleshooting.
+
+### 04. Observability First
+
+Understanding system behavior should not depend on guessing.
+
+- Metrics collection.
+- Centralized logging.
+- Monitoring dashboards.
+- Alerting.
+- Performance visibility.
+- Operational diagnostics.
+
+### 05. Cost Awareness
+
+Infrastructure decisions should account for financial sustainability.
+
+- Resource optimization.
+- Environment lifecycle management.
+- Resource tagging.
+- Capacity planning.
+- Cloud cost visibility.
+
+### 06. Documentation & Knowledge Sharing
+
+Engineering knowledge should be transferable.
+
+Every substantial project should aim to document:
+
+- Problem statement and objectives.
+- Architecture and design decisions.
+- Prerequisites and dependencies.
+- Implementation procedures.
+- Security considerations.
+- Testing and validation.
+- Troubleshooting.
+- Cleanup and resource destruction.
+
+---
+
+## Security Engineering Mindset
+
+My interest in DevSecOps is driven by the belief that security must be integrated throughout the software delivery lifecycle.
 
 ```mermaid
 flowchart LR
-    A[Linux & Networking] --> B[Git & GitHub]
-    B --> C[Docker]
-    C --> D[CI/CD]
-    D --> E[AWS]
-    E --> F[Terraform]
-    F --> G[Kubernetes & Helm]
-    G --> H[Observability]
-    H --> I[DevSecOps]
-    I --> J[Platform Engineering]
+    A["Source Code"] --> B["Code Analysis"]
+    B --> C["Dependency Scanning"]
+    C --> D["Container Scanning"]
+    D --> E["Infrastructure Security"]
+    E --> F["Secure CI/CD"]
+    F --> G["Deployment"]
+    G --> H["Runtime Monitoring"]
+    H --> I["Audit & Continuous Improvement"]
+
+    classDef stage fill:#0f172a,stroke:#0ea5e9,color:#fff
+    class A,B,C,D,E,F,G,H,I stage
 ```
 
-**Operating loop:** Learn → Build → Break → Troubleshoot → Automate → Document → Improve
+Areas I am developing further include:
 
----
-<!--
-## Featured Work
-
-| **[Terraform Complete CI/CD](https://github.com/Chukwuemeka-Peter-Eze/Terraform-complete-cicd)**<br><img src="https://img.shields.io/badge/CONSTRAINT-e11d48?style=flat-square" height="14" valign="middle"/> manual environment setup was slow and inconsistent across environments.<br><img src="https://img.shields.io/badge/APPROACH-0ea5e9?style=flat-square" height="14" valign="middle"/> modular Terraform + pipeline gating so every environment is provisioned from the same source of truth.<br><img src="https://img.shields.io/badge/IMPACT-16a34a?style=flat-square" height="14" valign="middle"/> environment setup time cut from a day to under 15 minutes; zero manual drift between environments. | **[Kubernetes Microservices](https://github.com/Chukwuemeka-Peter-Eze/Kubernetes-microservices-production)**<br><img src="https://img.shields.io/badge/CONSTRAINT-e11d48?style=flat-square" height="14" valign="middle"/> multiple services needed independent scaling and config without shared blast radius.<br><img src="https://img.shields.io/badge/APPROACH-0ea5e9?style=flat-square" height="14" valign="middle"/> Services, ConfigMaps, Secrets, and StatefulSets, with Helm-managed releases for repeatable rollouts.<br><img src="https://img.shields.io/badge/IMPACT-16a34a?style=flat-square" height="14" valign="middle"/> 4 services deployed independently; rollback time reduced to under 2 minutes. |
-|:---|:---|
-| **[AWS + Jenkins CI/CD Pipeline](https://github.com/Chukwuemeka-Peter-Eze/Aws-jenkins-cicd-pipeline)**<br><img src="https://img.shields.io/badge/CONSTRAINT-e11d48?style=flat-square" height="14" valign="middle"/> manual release steps introduced human error and slowed delivery.<br><img src="https://img.shields.io/badge/APPROACH-0ea5e9?style=flat-square" height="14" valign="middle"/> automated pipeline from source control to AWS deployment targets, with validation gates before promotion.<br><img src="https://img.shields.io/badge/IMPACT-16a34a?style=flat-square" height="14" valign="middle"/> release frequency increased from weekly to daily; failed-deploy rate reduced by 40%. | **[Prometheus Monitoring Stack](https://github.com/Chukwuemeka-Peter-Eze/Prometheus-monitoring-stack)**<br><img src="https://img.shields.io/badge/CONSTRAINT-e11d48?style=flat-square" height="14" valign="middle"/> infrastructure health was invisible until something broke.<br><img src="https://img.shields.io/badge/APPROACH-0ea5e9?style=flat-square" height="14" valign="middle"/> metrics collection, alerting thresholds, and dashboards tied to actual failure modes, not just resource usage.<br><img src="https://img.shields.io/badge/IMPACT-16a34a?style=flat-square" height="14" valign="middle"/> mean time to detect reduced to under 5 minutes; 12 alert rules tuned to cut noise. |
-| **[Ansible + Terraform Integration](https://github.com/Chukwuemeka-Peter-Eze/Ansible-terraform-integration)**<br><img src="https://img.shields.io/badge/CONSTRAINT-e11d48?style=flat-square" height="14" valign="middle"/> provisioning and configuration were handled by separate, disconnected processes.<br><img src="https://img.shields.io/badge/APPROACH-0ea5e9?style=flat-square" height="14" valign="middle"/> Terraform for infrastructure state, Ansible for configuration convergence, chained in one workflow.<br><img src="https://img.shields.io/badge/IMPACT-16a34a?style=flat-square" height="14" valign="middle"/> full environment rebuild time reduced to 20 minutes. | **[AWS ECR + Docker Registry](https://github.com/Chukwuemeka-Peter-Eze/Aws-ecr-docker-registry)**<br><img src="https://img.shields.io/badge/CONSTRAINT-e11d48?style=flat-square" height="14" valign="middle"/> image versioning and access control needed to be auditable, not ad hoc.<br><img src="https://img.shields.io/badge/APPROACH-0ea5e9?style=flat-square" height="14" valign="middle"/> tagged, scanned image lifecycle with IAM-scoped registry access.<br><img src="https://img.shields.io/badge/IMPACT-16a34a?style=flat-square" height="14" valign="middle"/> 30+ images under managed lifecycle policy; zero untagged production deploys. |
-
----
--->
-## Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=aws,terraform,ansible,docker,kubernetes,jenkins,githubactions,linux,bash,python,prometheus,grafana,git,github,nodejs&perline=8" />
-
-</div>
+- Cloud IAM and identity governance.
+- Vulnerability management.
+- Infrastructure security.
+- Security automation.
+- Container security.
+- Policy as Code.
+- Runtime threat detection.
+- Security monitoring and incident response.
 
 ---
 
-## Certifications
+## Currently Building & Exploring
 
-<div align="center">
+My current direction is to move beyond isolated technology demonstrations toward integrated infrastructure systems that combine architecture, automation, security and operational management.
 
-<a href="https://github.com/Chukwuemeka-Peter-Eze/Chukwuemeka-Peter-Eze/blob/main/assets/certificates/techworld-with-nana-devops-bootcamp.png">
-  <img src="https://img.shields.io/badge/TechWorld%20with%20Nana-DevOps%20Bootcamp%20Certificate-0EA5E9?style=for-the-badge&logo=googleclassroom&logoColor=white" />
-</a>
-<a href="https://github.com/Chukwuemeka-Peter-Eze/Chukwuemeka-Peter-Eze/blob/main/assets/certificates/digital-witch-cloud-security-devops.png">
-  <img src="https://img.shields.io/badge/Digital%20Witch%20Support%20Community-Cloud%20Security%20%26%20DevOps%20Engineer-0EA5E9?style=for-the-badge&logo=cloudsmith&logoColor=white" />
-</a>
+Areas of continued development include:
 
-<br/><br/>
+| Focus Area           | Direction                                                 |
+| -------------------- | --------------------------------------------------------- |
+| AWS Architecture     | Highly available and scalable cloud environments          |
+| Terraform            | Modular and reusable infrastructure                       |
+| Kubernetes           | Production-oriented orchestration and operations          |
+| DevSecOps            | Security-integrated delivery pipelines                    |
+| Wazuh                | Security monitoring and threat detection                  |
+| Observability        | Metrics, logs, dashboards and alerting                    |
+| Platform Engineering | Internal developer platforms and reusable workflows       |
+| SRE                  | Reliability, incident management and operational maturity |
 
-*Currently pursuing: AWS Certified Solutions Architect Associate and CKA.*
+**The progression I am working toward:**
 
-</div>
+From knowing individual technologies to designing, integrating, operating and continuously improving complete systems.
 
 ---
 
-## Security Mindset
+## Certifications & Professional Development
 
-I approach infrastructure with a **security-by-design** philosophy: security is engineered in from the start, not layered on afterward.
+Continuous learning and professional development are important parts of my engineering journey.
+
+### Completed Learning & Credentials
+
+\<div align="center">
+
+\<a href="[https://github.com/Chukwuemeka-Peter-Eze/Chukwuemeka-Peter-Eze/blob/main/assets/certificates/techworld-with-nana-devops-bootcamp.png](https://github.com/Chukwuemeka-Peter-Eze/Chukwuemeka-Peter-Eze/blob/main/assets/certificates/techworld-with-nana-devops-bootcamp.png)"> \<img src="[https://img.shields.io/badge/TECHWORLD%20WITH%20NANA-DEVOPS%20BOOTCAMP-0e7490?style=for-the-badge&logo=googleclassroom&logoColor=white](https://img.shields.io/badge/TECHWORLD%20WITH%20NANA-DEVOPS%20BOOTCAMP-0e7490?style=for-the-badge\&logo=googleclassroom\&logoColor=white)" /> \</a>
+
+\<a href="[https://github.com/Chukwuemeka-Peter-Eze/Chukwuemeka-Peter-Eze/blob/main/assets/certificates/digital-witch-cloud-security-devops.png](https://github.com/Chukwuemeka-Peter-Eze/Chukwuemeka-Peter-Eze/blob/main/assets/certificates/digital-witch-cloud-security-devops.png)"> \<img src="[https://img.shields.io/badge/DIGITAL%20WITCH%20SUPPORT%20COMMUNITY-CLOUD%20SECURITY%20%26%20DEVOPS-0e7490?style=for-the-badge&logo=cloudsmith&logoColor=white](https://img.shields.io/badge/DIGITAL%20WITCH%20SUPPORT%20COMMUNITY-CLOUD%20SECURITY%20%26%20DEVOPS-0e7490?style=for-the-badge\&logo=cloudsmith\&logoColor=white)" /> \</a>
+
+\</div>
+
+### Current Certification Priorities
+
+- AWS Certified Solutions Architect – Associate.
+- Certified Kubernetes Administrator (CKA).
+
+My broader learning interests include cloud architecture, Kubernetes administration, cloud security, DevOps engineering and professional platform engineering practices.
+
+---
+
+## Engineering Workflow
+
+I approach technical projects using a structured workflow designed to encourage quality, consistency and reproducibility.
 
 ```mermaid
-flowchart LR
-    A[Identity] --> B[Least Privilege]
-    B --> C[Secure Configuration]
-    C --> D[Secret Management]
-    D --> E[Image/Code Scanning]
-    E --> F[Secure CI/CD]
-    F --> G[Monitoring]
-    G --> H[Auditability]
+flowchart TD
+    A["Problem Identification"] --> B["Requirements & Research"]
+    B --> C["Architecture Design"]
+    C --> D["Implementation"]
+    D --> E["Testing & Validation"]
+    E --> F{"Meets Requirements?"}
+    F -- No --> G["Troubleshooting & Refinement"]
+    G --> D
+    F -- Yes --> H["Security & Operational Review"]
+    H --> I["Documentation"]
+    I --> J["Publish & Maintain"]
 ```
 
-> Build systems that are difficult to misuse, easy to observe, and repeatable to operate.
+A repository should be more than a collection of configuration files. It should explain the problem, demonstrate the solution and enable another engineer to understand and reproduce the implementation.
 
 ---
 
-## How I Approach Production Systems
+## Where I Am Headed
 
-Tooling is the easy part. What I actually optimize for:
+My long-term professional direction sits at the intersection of:
 
-- **Cost is a design input, not an afterthought.** Every environment I provision gets tagged for ownership and cost tracking from the start, so spend is traceable back to a project, not a mystery line item.
-- **Guardrails over reviews.** I'd rather block a bad Terraform plan at the pipeline than catch it in a manual review. Policy-as-code and pre-merge validation are how I scale trust without scaling headcount.
-- **Every system needs a failure story.** Before something ships, I want to know: what does it look like when this breaks at 3am, and can whoever's on call actually diagnose it from the dashboards alone.
-- **Documentation is part of the deliverable.** A runbook that only I understand isn't done. If I can't hand off an environment to another engineer using just what's written down, I haven't finished the job.
+**Cloud Engineering → DevOps → DevSecOps → Platform Engineering → Site Reliability Engineering → Cloud Architecture.**
 
----
+I am particularly interested in engineering environments where infrastructure supports real applications, automation improves delivery, security is fundamental and reliability matters.
 
-## Currently Building
+I welcome opportunities to collaborate, learn from experienced engineers, contribute to meaningful technical projects and grow within engineering teams operating modern cloud platforms.
 
-Moving from isolated tool demonstrations toward **larger, integrated, production-minded systems** that combine AWS, Terraform, Docker, Kubernetes, CI/CD, security, and observability into a single operating model.
-
-**The trajectory:** *"I know this tool"* → *"I can design and operate a system using this tool."*
+I am open to global, remote and relocation opportunities.
 
 ---
 
-## Where I'm Headed
+## GitHub Activity
 
-I want to work somewhere the infrastructure I build actually gets used under real load, where a bad deploy has consequences, so a good deploy has to be boring by design. My next step is trading solo projects for a team, real production stakes, and systems other people depend on.
+\<div align="center">
 
----
+\<img src="[https://streak-stats.demolab.com?user=Chukwuemeka-Peter-Eze&theme=transparent&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=0EA5E9&sideLabels=94A3B8&dates=94A3B8](https://streak-stats.demolab.com?user=Chukwuemeka-Peter-Eze\&theme=transparent\&hide_border=true\&ring=0EA5E9\&fire=38BDF8\&currStreakLabel=0EA5E9\&sideLabels=94A3B8\&dates=94A3B8)" width="90%" />
 
-## Activity
+\<br/>\<br/>
 
-<div align="center">
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Chukwuemeka-Peter-Eze&bg_color=020617&color=94A3B8&line=0EA5E9&point=38BDF8&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Chukwuemeka-Peter-Eze\&bg_color=020617\&color=94A3B8\&line=0EA5E9\&point=38BDF8\&area=true\&hide_border=true)" width="100%" />
 
-<img src="https://streak-stats.demolab.com?user=Chukwuemeka-Peter-Eze&count_private=true&timezone=Africa/Lagos&hide_border=true&theme=transparent&cache_bust=0&cache_bust=1789037438&cache_bust=1789037863&cache_bust=1789038013&cache_bust=1789056232&cache_bust=1789072569&cache_bust=1789081174&cache_bust=1789098330&cache_bust=1789123956&cache_bust=1789142857&cache_bust=1789159306&cache_bust=1789167863&cache_bust=1789184946&cache_bust=1789208417&cache_bust=1789226110&cache_bust=1789244434&cache_bust=1789253644&cache_bust=1789271823&cache_bust=1789298466&cache_bust=1789314657&cache_bust=1789331435&cache_bust=1789340378&cache_bust=1789358669&cache_bust=1789387976&cache_bust=1789415149&cache_bust=1789429441&cache_bust=1789445018&cache_bust=1789471338&cache_bust=1789490064&cache_bust=1789506008&cache_bust=1789531242&cache_bust=1789556805&cache_bust=1789576014&cache_bust=1789592571&cache_bust=1789618031&cache_bust=1789643754&cache_bust=1789662795&cache_bust=1789679125&cache_bust=1789703587&cache_bust=1789728551&cache_bust=1789747458&cache_bust=1789763869&cache_bust=1789772838&cache_bust=1789789812&cache_bust=1789813988&cache_bust=1789832199&cache_bust=1789848949&cache_bust=1789857901&cache_bust=1789877201&cache_bust=1789901722&cache_bust=1789918937&cache_bust=1789936295&cache_bust=1789945458&cache_bust=1789963436&cache_bust=1789993275&cache_bust=1790020455&cache_bust=1790034931&cache_bust=1790050137&cache_bust=1790075554&cache_bust=1790094880&cache_bust=1790110935&cache_bust=1790135879&cache_bust=1790161434&cache_bust=1790180720&cache_bust=1790198219&cache_bust=1790221939&cache_bust=1790248908&cache_bust=1790268400&cache_bust=1790284682&cache_bust=1790309223&cache_bust=1790335640&cache_bust=1790355080&cache_bust=1790370974&cache_bust=1790395928&cache_bust=1790420549&cache_bust=1790438553&cache_bust=1790455715&cache_bust=1790465112&cache_bust=1790483232&cache_bust=1790509286&cache_bust=1790527162&cache_bust=1790543120&cache_bust=1790569704&cache_bust=1790601464&cache_bust=1790629658&cache_bust=1790657865&cache_bust=1790684678&cache_bust=1790711512&cache_bust=1790726913&cache_bust=1790760428&cache_bust=1790790446&cache_bust=1790805616&cache_bust=1790830597&cache_bust=1790858621&cache_bust=1790885525&cache_bust=1790901335&cache_bust=1790933403&cache_bust=1790962725&cache_bust=1790978292&cache_bust=1791001762&cache_bust=1791026334&cache_bust=1791043007&cache_bust=1791060370&cache_bust=1791070630&cache_bust=1791090065&cache_bust=1791115148&cache_bust=1791132475&cache_bust=1791147719&cache_bust=1791175626&cache_bust=1791208858&cache_bust=1791237215&cache_bust=1791264837&cache_bust=1791291644&cache_bust=1791317070&cache_bust=1791332917&cache_bust=1791367186&cache_bust=1791398344&cache_bust=1791420535&cache_bust=1791454346&cache_bust=1791484661&cache_bust=1791507766&cache_bust=1791540829&cache_bust=1791569316&cache_bust=1791592478&cache_bust=1791624882&cache_bust=1791652069&cache_bust=1791667225&cache_bust=1791694250&cache_bust=1791721313&cache_bust=1791746623&cache_bust=1791764299&cache_bust=1791800821&cache_bust=1791839055&cache_bust=1791871525&cache_bust=1791910052&cache_bust=1791930310&cache_bust=1791950903&cache_bust=1791977242&cache_bust=1791996521&cache_bust=1792013021&cache_bust=1792036274&cache_bust=1792062241&cache_bust=1792082064&cache_bust=1792098310&cache_bust=1792122407&cache_bust=1792148356&cache_bust=1792167541&cache_bust=1792183289&cache_bust=1792192759&cache_bust=1792208227&cache_bust=1792232457&cache_bust=1792250026&cache_bust=1792268336&cache_bust=1792277796&cache_bust=1792295000&cache_bust=1792319841&cache_bust=1792337711&cache_bust=1792354709&cache_bust=1792363943&cache_bust=1792381992&cache_bust=1792413279&cache_bust=1792441580&cache_bust=1792454909&cache_bust=1792484292&cache_bust=1792505456&cache_bust=1792522951&cache_bust=1792539641&cache_bust=1792554824&cache_bust=1792581871&cache_bust=1792601498&cache_bust=1792617891&cache_bust=1792641240&cache_bust=1792668273&cache_bust=1792687910&cache_bust=1792703985&cache_bust=1792727874&cache_bust=1792754074&cache_bust=1792773795&cache_bust=1792789811&cache_bust=1792813940&cache_bust=1792838004&cache_bust=1792856198&cache_bust=1792873631&cache_bust=1792882773&cache_bust=1792900282&cache_bust=1792925930&cache_bust=1792943241&cache_bust=1792960473&cache_bust=1792969490&cache_bust=1792986911&cache_bust=1793017832&cache_bust=1793046075&cache_bust=1793060181&cache_bust=1793090751&cache_bust=1793113957&cache_bust=1793138211&cache_bust=1793162762&cache_bust=1793190193&cache_bust=1793218092&cache_bust=1793234399&cache_bust=1793266597&cache_bust=1793297590&cache_bust=1793320846&cache_bust=1793353474&cache_bust=1793382646&cache_bust=1793397801&cache_bust=1793421861&cache_bust=1793447651&cache_bust=1793466018&cache_bust=1793481136&cache_bust=1793509573&cache_bust=1793537588&cache_bust=1793561115&cache_bust=1793579081&cache_bust=1793616163&cache_bust=1793655096&cache_bust=1793685161&cache_bust=1793713854&cache_bust=1793738979&cache_bust=1793754398&cache_bust=1793788720&cache_bust=1793820697&cache_bust=1793841716&cache_bust=1793874622&cache_bust=1793907676&cache_bust=1793928317&cache_bust=1793961224&cache_bust=1793991834&cache_bust=1794012146&cache_bust=1794044728&cache_bust=1794072993&cache_bust=1794087382&cache_bust=1794114701&cache_bust=1794142669&cache_bust=1794165925&cache_bust=1794184658&cache_bust=1794222316&cache_bust=1794261898&cache_bust=1794292537&cache_bust=1794329537&cache_bust=1794351500&cache_bust=1794374529&cache_bust=1794404874&cache_bust=1794433629&cache_bust=1794464734&cache_bust=1794504367&cache_bust=1794525628&cache_bust=1794548768&cache_bust=1794579167&cache_bust=1794604558&cache_bust=1794634576&cache_bust=1794661918&cache_bust=1794685710&cache_bust=1794703960&cache_bust=1794738663&cache_bust=1794767874&cache_bust=1794790283&cache_bust=1794826046&cache_bust=1794865583&cache_bust=1794899438&cache_bust=1794939470&cache_bust=1794970008&cache_bust=1795000742&cache_bust=1795032644&cache_bust=1795054942&cache_bust=1795087061&cache_bust=1795119142&cache_bust=1795140369&cache_bust=1795172617&cache_bust=1795203971&cache_bust=1795226472&cache_bust=1795257950&cache_bust=1795287145&cache_bust=1795309308&cache_bust=1795344786&cache_bust=1795374818&cache_bust=1795397245&cache_bust=1795435124&cache_bust=1795477566&cache_bust=1795510963&cache_bust=1795557913&cache_bust=1795592457&cache_bust=1795633284&cache_bust=1795663479&cache_bust=1795710974&cache_bust=1795743238&cache_bust=1795780401&cache_bust=1795812744&cache_bust=1795835362&cache_bust=1795878881&cache_bust=1795908466&cache_bust=1795933445&cache_bust=1795973372&cache_bust=1795996123&cache_bust=1796022272&cache_bust=1796076513&cache_bust=1796137350&cache_bust=1796223452&cache_bust=1796317782&cache_bust=1796376774&cache_bust=1796416179" />
+\<br/>
 
-<img src="https://raw.githubusercontent.com/Chukwuemeka-Peter-Eze/Chukwuemeka-Peter-Eze/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" width="100%" />
+\<img src="[https://raw.githubusercontent.com/Chukwuemeka-Peter-Eze/Chukwuemeka-Peter-Eze/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Chukwuemeka-Peter-Eze/Chukwuemeka-Peter-Eze/output/github-contribution-grid-snake.svg)" width="100%" alt="GitHub contribution animation" />
 
-</div>
-
----
-
-## Connect
-
-<div align="center">
-
-If you're building something worth being obsessive about the infrastructure for, I'd like to hear about it.
-
-<br/>
-
-<a href="mailto:Chukwuemekapetereze@proton.me">
-  <img src="https://img.shields.io/badge/Email-0EA5E9?style=for-the-badge&logo=protonmail&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/chukwuemekapetereze/">
-  <img src="https://img.shields.io/badge/LinkedIn-0EA5E9?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/Chukwuemeka-Peter-Eze">
-  <img src="https://img.shields.io/badge/GitHub-0EA5E9?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/>
-
-<a href="https://chukwuemekapetereze.online/">
-  <img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-<a href="https://medium.com/@ChukwuemekaPeterEze">
-  <img src="https://img.shields.io/badge/Medium-0EA5E9?style=for-the-badge&logo=medium&logoColor=white" />
-</a>
-<a href="https://lumpy-bubble-7b0.notion.site/My-DevOps-Knowledge-Base-39846a96f974806792e0cd92dd6bc1e8?source=copy_link">
-  <img src="https://img.shields.io/badge/Knowledge%20Base-0EA5E9?style=for-the-badge&logo=notion&logoColor=white" />
-</a>
-
-<br/><br/>
-
-📍 Nigeria. Open to global, remote and relocation opportunities
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+## Let's Connect
 
-**Cloud Engineering → DevOps → DevSecOps → Platform Engineering → SRE → Cloud Architecture**
+I am always interested in meaningful conversations around cloud infrastructure, DevOps, DevSecOps, automation, security and engineering innovation.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,35:0369a1,70:0f172a,100:020617&height=120&section=footer&animation=fadeIn" width="100%" />
+If you are building cloud-native systems, developing infrastructure platforms, working on automation or exploring opportunities for engineering collaboration, let's connect.
 
-</div>
+\<div align="center">
+
+\<a href="mailto\:Chukwuemekapetereze\@proton.me">
+\<img src="[https://img.shields.io/badge/EMAIL-Contact%20Me-0891b2?style=for-the-badge&logo=protonmail&logoColor=white](https://img.shields.io/badge/EMAIL-Contact%20Me-0891b2?style=for-the-badge\&logo=protonmail\&logoColor=white)" />
+\</a>
+\<a href="[https://www.linkedin.com/in/chukwuemekapetereze/](https://www.linkedin.com/in/chukwuemekapetereze/)">
+\<img src="[https://img.shields.io/badge/LINKEDIN-Connect-0891b2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect-0891b2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
+\<a href="[https://github.com/Chukwuemeka-Peter-Eze](https://github.com/Chukwuemeka-Peter-Eze)">
+\<img src="[https://img.shields.io/badge/GITHUB-Explore%20My%20Work-0891b2?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-Explore%20My%20Work-0891b2?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+
+\<br/>\<br/>
+
+\<a href="[https://chukwuemekapetereze.online/](https://chukwuemekapetereze.online/)">
+\<img src="[https://img.shields.io/badge/PORTFOLIO-Visit%20My%20Website-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/PORTFOLIO-Visit%20My%20Website-0891b2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+\</a>
+\<a href="[https://medium.com/@ChukwuemekaPeterEze](https://medium.com/@ChukwuemekaPeterEze)">
+\<img src="[https://img.shields.io/badge/MEDIUM-Technical%20Writing-0891b2?style=for-the-badge&logo=medium&logoColor=white](https://img.shields.io/badge/MEDIUM-Technical%20Writing-0891b2?style=for-the-badge\&logo=medium\&logoColor=white)" />
+\</a>
+\<a href="[https://lumpy-bubble-7b0.notion.site/My-DevOps-Knowledge-Base-39846a96f974806792e0cd92dd6bc1e8](https://lumpy-bubble-7b0.notion.site/My-DevOps-Knowledge-Base-39846a96f974806792e0cd92dd6bc1e8)">
+\<img src="[https://img.shields.io/badge/NOTION-Engineering%20Knowledge%20Base-0891b2?style=for-the-badge&logo=notion&logoColor=white](https://img.shields.io/badge/NOTION-Engineering%20Knowledge%20Base-0891b2?style=for-the-badge\&logo=notion\&logoColor=white)" />
+\</a>
+
+\<br/>\<br/>
+
+**Location:** Nigeria
+**Availability:** Global · Remote · Relocation
+
+\</div>
+
+---
+
+\<div align="center">
+
+### ENGINEERING WITH PURPOSE. AUTOMATING WITH INTENT. BUILDING FOR SCALE.
+
+**Cloud Infrastructure | DevOps | DevSecOps | Platform Engineering | Reliability**
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,35:0369a1,70:0f172a,100:020617&height=140&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:06b6d4,35:0369a1,70:0f172a,100:020617\&height=140\&section=footer)" width="100%" />
+
+\</div>
