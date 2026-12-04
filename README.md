@@ -1,17 +1,19 @@
  <div align="center">
 
 <a href="https://github.com/Chukwuemeka-Peter-Eze">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:06b6d4&height=240&section=header&text=CHUKWUEMEKA%20PETER%20EZE&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=CLOUD%20ENGINEERING%20%7C%20DEVOPS%20%7C%20DEVSECOPS%20%7C%20PLATFORM%20ENGINEERING&descAlignY=56&descSize=14&animation=fadeIn" width="100%" alt="Chukwuemeka Peter Eze - Cloud and DevOps Engineering" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:06b6d4&height=240&section=header&text=CHUKWUEMEKA%20PETER%20EZE&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=CLOUD%20SECURITY%20%7C%20DEVOPS%20%7C%20DEVSECOPS%20%7C%20PLATFORM%20ENGINEERING&descAlignY=56&descSize=14&animation=fadeIn" width="100%" alt="Chukwuemeka Peter Eze - Cloud Security and DevOps Engineering" />
 </a>
 
-# Building Infrastructure. Automating Operations. Engineering Reliability.
+# Engineering Secure Infrastructure. Automating Delivery. Building Resilient Systems.
 
-**Cloud & DevOps Engineer | Cloud Security | Infrastructure Automation | Platform Engineering**
+**Cloud Security & DevOps Engineer | Cloud Infrastructure | DevSecOps | Infrastructure Automation | Platform Engineering**
 
-I explore, design and implement cloud infrastructure and automation solutions with a focus on security, scalability, reliability and operational excellence.
+I focus on the architecture, provisioning, automation, security and operation of modern cloud infrastructure and application delivery environments.
+
+My engineering interests encompass infrastructure as code, cloud security, container orchestration, CI/CD automation, observability and reliability engineering — bringing these disciplines together to build secure, scalable, maintainable and operationally resilient systems.
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Cloud+Infrastructure+%26+Architecture;Infrastructure+as+Code+%26+Automation;Containers+%26+Kubernetes+Orchestration;CI%2FCD+%26+DevSecOps;Observability+%26+Reliability+Engineering;Building+Toward+Platform+Engineering" alt="Cloud and DevOps engineering focus" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Cloud+Architecture+%26+Infrastructure+Engineering;Cloud+Security+%26+Identity+Governance;Infrastructure+as+Code+%26+Automation;Kubernetes+%26+Container+Orchestration;CI%2FCD+%26+DevSecOps+Engineering;Observability+%26+Site+Reliability+Engineering;Platform+Engineering+%26+Infrastructure+Automation" alt="Engineering disciplines and technical focus" />
 </a>
 
 <br/>
@@ -23,10 +25,10 @@ I explore, design and implement cloud infrastructure and automation solutions wi
   <img src="https://img.shields.io/github/followers/Chukwuemeka-Peter-Eze?label=FOLLOWERS&style=for-the-badge&color=0891b2" alt="GitHub followers" />
 </a>
 <a href="https://github.com/Chukwuemeka-Peter-Eze?tab=repositories">
-  <img src="https://img.shields.io/badge/FOCUS-Cloud%20%26%20Platform%20Engineering-0891b2?style=for-the-badge" alt="Engineering focus" />
+  <img src="https://img.shields.io/badge/FOCUS-Cloud%20Security%20%26%20DevOps-0891b2?style=for-the-badge" alt="Engineering focus" />
 </a>
 <a href="mailto:Chukwuemekapetereze@proton.me">
-  <img src="https://img.shields.io/badge/OPEN%20TO-Professional%20Opportunities-0891b2?style=for-the-badge" alt="Open to opportunities" />
+  <img src="https://img.shields.io/badge/OPEN%20TO-Professional%20Opportunities-0891b2?style=for-the-badge" alt="Professional opportunities" />
 </a>
 
 </div>
@@ -35,184 +37,183 @@ I explore, design and implement cloud infrastructure and automation solutions wi
 
 <div align="center">
 
-[ABOUT](#about-me) · [CAPABILITIES](#engineering-capabilities) · [LIFECYCLE](#engineering-lifecycle) · [PROJECTS](#flagship-engineering-projects) · [TECHNOLOGIES](#technology-ecosystem) · [SECURITY](#security-engineering) · [CERTIFICATIONS](#certifications--professional-development) · [CONNECT](#lets-connect)
+[PROFILE](#professional-profile) · [CAPABILITIES](#core-engineering-domains) · [ARCHITECTURE](#infrastructure-engineering-lifecycle) · [PROJECTS](#selected-engineering-projects) · [TECHNOLOGIES](#technology-stack) · [SECURITY](#security--reliability-principles) · [DEVELOPMENT](#professional-development) · [CONNECT](#professional-connections)
 
 </div>
 
 ---
 
-## About Me
+## Professional Profile
 
-I am **Chukwuemeka Peter Eze**, a Cloud and DevOps engineering enthusiast focused on designing, automating, securing and operating modern infrastructure.
+I am **Chukwuemeka Peter Eze**, a Cloud Security & DevOps Engineer focused on cloud infrastructure, infrastructure automation, secure application delivery and modern infrastructure operations.
 
-My engineering interests span the complete infrastructure lifecycle, from cloud architecture and infrastructure provisioning to application deployment, container orchestration, security automation, monitoring and reliability engineering.
+My engineering focus is centred on the systems and processes that enable organizations to provision infrastructure, deploy applications, enforce security controls, monitor workloads and maintain reliable technology environments.
 
-I approach engineering as a systems discipline.
+I approach infrastructure engineering from a systems perspective: understanding how compute, networking, storage, identity, security, automation and application workloads interact within a broader technology environment.
 
-Rather than learning technologies in isolation, I focus on understanding how different components interact to support applications, infrastructure and business operations.
+My areas of technical focus include:
 
-My practical engineering interests include:
+- **Cloud Infrastructure & Architecture:** Cloud resource provisioning, network architecture, compute, storage, identity and infrastructure governance.
+- **Infrastructure as Code:** Declarative infrastructure provisioning, reusable modules, configuration management and infrastructure lifecycle automation.
+- **Cloud Security & DevSecOps:** Identity and access management, security controls, secrets management, vulnerability assessment and security-integrated delivery pipelines.
+- **Containerization & Orchestration:** Container image management, Kubernetes workloads, service discovery, deployment management and workload security.
+- **CI/CD & Release Engineering:** Automated build, testing, integration, deployment and release management.
+- **Observability & Reliability:** Metrics, centralized logging, monitoring, alerting, system health and operational diagnostics.
+- **Platform Engineering:** Reusable infrastructure capabilities, standardized deployment workflows and developer self-service foundations.
 
-- Cloud architecture and infrastructure provisioning.
-- Infrastructure as Code and configuration management.
-- Containerization and Kubernetes orchestration.
-- Continuous Integration and Continuous Delivery.
-- Cloud security and DevSecOps.
-- Infrastructure monitoring and observability.
-- Automation and operational efficiency.
-- Scalable and maintainable infrastructure architectures.
+**Engineering Mission**
 
-**My Engineering Objective**
-
-Build infrastructure that is secure by design, automated by default, observable in operation, resilient under failure and reproducible through code.
+To engineer secure, automated and resilient infrastructure environments where architecture, operational discipline and security controls work together to support dependable application delivery and sustainable technology operations.
 
 ---
 
-## Engineering Capabilities
+## Core Engineering Domains
 
-I organize my engineering practice around interconnected infrastructure and operational disciplines.
+My engineering practice is organized around the following interconnected technical disciplines.
 
-| Engineering Domain | Areas of Focus |
+| Engineering Domain | Technical Scope |
 |---|---|
-| Cloud Engineering | Cloud architecture, compute, networking, storage, IAM and governance |
-| Infrastructure as Code | Terraform, modular infrastructure, state management and provisioning |
-| Configuration Management | Ansible, automation and configuration consistency |
-| Containerization | Docker, image management, registries and container security |
-| Orchestration | Kubernetes, workloads, services, networking and Helm |
-| CI/CD Engineering | Jenkins, GitHub Actions, pipeline automation and deployment strategies |
-| DevSecOps | IAM, secrets management, vulnerability scanning and security gates |
-| Observability | Prometheus, Grafana, metrics, dashboards and alerting |
-| Linux & Automation | Linux administration, Bash, Python and troubleshooting |
-| Platform Engineering | Developer workflows, reusable infrastructure and self-service foundations |
-| Site Reliability Engineering | Reliability, monitoring, incident response and recovery |
+| Cloud Infrastructure & Architecture | Cloud architecture, compute, networking, storage, IAM, governance and resource management |
+| Cloud Security | Identity governance, least privilege, network security, encryption, security monitoring and compliance controls |
+| Infrastructure as Code | Terraform, reusable modules, remote state, infrastructure provisioning and configuration management |
+| Configuration Management | Ansible, system configuration, automation and configuration consistency |
+| Container Engineering | Docker, image lifecycle management, container registries and workload security |
+| Container Orchestration | Kubernetes, workload scheduling, services, ingress, networking, Helm and cluster operations |
+| CI/CD & Release Engineering | Jenkins, GitHub Actions, pipeline automation, testing and deployment strategies |
+| DevSecOps | Security scanning, secrets management, vulnerability assessment, policy enforcement and pipeline security |
+| Observability Engineering | Prometheus, Grafana, metrics, logs, dashboards, alerting and operational visibility |
+| Linux & Systems Administration | Linux administration, Bash, Python, system services and infrastructure troubleshooting |
+| Platform Engineering | Internal developer platforms, reusable infrastructure, automation and standardized workflows |
+| Site Reliability Engineering | Service reliability, availability, incident response, recovery and continuous improvement |
 
 ---
 
-## Engineering Lifecycle
+## Infrastructure Engineering Lifecycle
 
-I think about infrastructure as a connected operating system rather than a collection of independent tools.
+I view infrastructure engineering as an integrated lifecycle spanning architecture, provisioning, configuration, application delivery, security enforcement and operational management.
 
-The following illustrates the engineering lifecycle that guides my learning and practical implementations.
+The following model illustrates how these disciplines interact throughout the infrastructure lifecycle.
 
 ```mermaid
 flowchart TB
-    A["01. PLAN & DESIGN<br/>Requirements · Architecture · Cost"]
-    B["02. PROVISION<br/>Cloud Infrastructure · Terraform"]
-    C["03. CONFIGURE<br/>Linux · Ansible · Networking"]
-    D["04. PACKAGE<br/>Docker · Image Registries"]
-    E["05. ORCHESTRATE<br/>Kubernetes · Helm"]
-    F["06. DELIVER<br/>CI/CD · Jenkins · GitHub Actions"]
-    G["07. SECURE<br/>IAM · Secrets · Security Scanning"]
-    H["08. OBSERVE<br/>Prometheus · Grafana · Logging"]
-    I["09. OPERATE & IMPROVE<br/>Reliability · Recovery · Optimization"]
+    A["01. ARCHITECTURE & DESIGN<br/>Requirements · Architecture · Capacity · Cost"]
+    B["02. INFRASTRUCTURE PROVISIONING<br/>Cloud Resources · Terraform · Networking"]
+    C["03. CONFIGURATION MANAGEMENT<br/>Linux · Ansible · System Configuration"]
+    D["04. APPLICATION PACKAGING<br/>Docker · Container Registries"]
+    E["05. WORKLOAD ORCHESTRATION<br/>Kubernetes · Helm · Service Discovery"]
+    F["06. CONTINUOUS DELIVERY<br/>CI/CD · Jenkins · GitHub Actions"]
+    G["07. SECURITY ENFORCEMENT<br/>IAM · Secrets · Vulnerability Assessment"]
+    H["08. OBSERVABILITY<br/>Metrics · Logs · Monitoring · Alerting"]
+    I["09. OPERATIONS & RELIABILITY<br/>Incident Response · Recovery · Optimization"]
 
     A --> B --> C --> D --> E --> F --> G --> H --> I
     I -.->|"Continuous improvement"| A
 
     classDef design fill:#0f172a,stroke:#38bdf8,color:#fff
-    classDef build fill:#172554,stroke:#0ea5e9,color:#fff
-    classDef secure fill:#164e63,stroke:#22d3ee,color:#fff
-    classDef operate fill:#0f172a,stroke:#06b6d4,color:#fff
+    classDef infrastructure fill:#172554,stroke:#0ea5e9,color:#fff
+    classDef security fill:#164e63,stroke:#22d3ee,color:#fff
+    classDef operations fill:#0f172a,stroke:#06b6d4,color:#fff
 
     class A design
-    class B,C,D,E,F build
-    class G secure
-    class H,I operate
+    class B,C,D,E,F infrastructure
+    class G security
+    class H,I operations
 ```
 
-**My Engineering Philosophy**
+**Engineering Approach**
 
-Learn → Design → Build → Test → Break → Troubleshoot → Secure → Automate → Document → Improve.
+Architect → Provision → Configure → Build → Integrate → Secure → Deploy → Observe → Operate → Optimize.
 
 ---
 
-## Flagship Engineering Projects
+## Selected Engineering Projects
 
-My repositories document practical implementations and explorations across cloud, DevOps, infrastructure automation and modern engineering practices.
+My repositories document hands-on engineering implementations across cloud infrastructure, automation, container orchestration, continuous delivery and observability.
 
-I prioritize reproducibility, technical documentation, architecture and understanding the engineering decisions behind each implementation.
+The objective is to demonstrate not just familiarity with individual technologies, but an understanding of how infrastructure components, automation workflows and operational controls work together.
 
-### 01. Infrastructure as Code & Automation
+### 01. Infrastructure Engineering & Automation
 
 **[Terraform Complete CI/CD](https://github.com/Chukwuemeka-Peter-Eze/Terraform-complete-cicd)**
 
-Exploring infrastructure provisioning and delivery automation through Terraform and CI/CD workflows.
+Infrastructure provisioning and delivery automation using Terraform and CI/CD workflows.
 
-Focus areas:
-- Infrastructure as Code.
+**Engineering Focus:**
+- Declarative infrastructure provisioning.
 - Reusable infrastructure definitions.
-- Environment consistency.
-- Pipeline validation and deployment automation.
+- Terraform state management.
+- Infrastructure validation and deployment workflows.
 - Infrastructure lifecycle management.
 
 **[Ansible + Terraform Integration](https://github.com/Chukwuemeka-Peter-Eze/Ansible-terraform-integration)**
 
-Connecting infrastructure provisioning with configuration management to establish repeatable infrastructure workflows.
+Integration of infrastructure provisioning and configuration management to establish repeatable environment deployment workflows.
 
-Focus areas:
-- Terraform provisioning.
-- Ansible configuration management.
+**Engineering Focus:**
+- Infrastructure provisioning with Terraform.
+- Configuration management with Ansible.
 - Infrastructure orchestration.
-- Configuration consistency.
-- Automated environment preparation.
+- Configuration consistency and drift considerations.
+- Automated system preparation.
 
-### 02. Containerization & Orchestration
+### 02. Container Engineering & Orchestration
 
 **[Kubernetes Microservices](https://github.com/Chukwuemeka-Peter-Eze/Kubernetes-microservices-production)**
 
-Exploring the deployment and management of distributed application components using Kubernetes.
+Containerized application deployment and orchestration using Kubernetes, with emphasis on workload management and distributed application architecture.
 
-Focus areas:
-- Kubernetes workloads and services.
+**Engineering Focus:**
+- Kubernetes workload controllers.
+- Services and application networking.
 - ConfigMaps and Secrets.
-- StatefulSets.
+- StatefulSets and persistent workloads.
 - Helm-based application deployment.
 - Application configuration and lifecycle management.
 
 **[AWS ECR + Docker Registry](https://github.com/Chukwuemeka-Peter-Eze/Aws-ecr-docker-registry)**
 
-Exploring container image management and registry integration using Amazon Elastic Container Registry.
+Container image management and registry integration using Amazon Elastic Container Registry.
 
-Focus areas:
-- Docker image creation and tagging.
+**Engineering Focus:**
+- Container image construction and tagging.
 - Amazon ECR integration.
-- IAM-based access control.
-- Image lifecycle management.
-- Container delivery workflows.
+- IAM-based registry access.
+- Image versioning and lifecycle management.
+- Container image delivery workflows.
 
-### 03. CI/CD & Cloud Deployment
+### 03. Continuous Integration & Cloud Delivery
 
 **[AWS + Jenkins CI/CD Pipeline](https://github.com/Chukwuemeka-Peter-Eze/Aws-jenkins-cicd-pipeline)**
 
-Exploring automated application delivery through Jenkins and AWS infrastructure.
+Automated application integration and delivery workflows using Jenkins and AWS infrastructure.
 
-Focus areas:
-- Continuous Integration.
-- Automated build and deployment workflows.
-- AWS integration.
+**Engineering Focus:**
+- Continuous Integration pipelines.
+- Build and deployment automation.
+- AWS service integration.
 - Pipeline execution and validation.
-- Deployment consistency.
+- Deployment consistency and repeatability.
 
-### 04. Monitoring & Observability
+### 04. Observability & Infrastructure Monitoring
 
 **[Prometheus Monitoring Stack](https://github.com/Chukwuemeka-Peter-Eze/Prometheus-monitoring-stack)**
 
-Exploring monitoring foundations for understanding infrastructure and application health.
+Monitoring and visualization infrastructure using Prometheus and Grafana to establish visibility into system and application performance.
 
-Focus areas:
-- Prometheus metrics collection.
-- Monitoring architecture.
-- Grafana visualization.
+**Engineering Focus:**
+- Metrics collection and monitoring architecture.
+- Prometheus configuration.
+- Grafana dashboards and visualization.
 - Alerting and operational visibility.
 - Infrastructure health monitoring.
 
 ---
 
-## Technology Ecosystem
+## Technology Stack
 
-The following technologies represent the tools and platforms within my current engineering learning and implementation ecosystem.
+The following technologies form the core of my infrastructure engineering, automation, security and operational toolchain.
 
-### Cloud Platforms & Infrastructure
+### Cloud Platforms & Systems
 
 <div align="center">
 
@@ -220,7 +221,7 @@ The following technologies represent the tools and platforms within my current e
 
 </div>
 
-### Infrastructure Automation & Configuration Management
+### Infrastructure as Code & Automation
 
 <div align="center">
 
@@ -262,138 +263,159 @@ The following technologies represent the tools and platforms within my current e
 
 ---
 
-## Engineering Standards
+## Security & Reliability Principles
 
-I believe the difference between a working technical demonstration and a well-engineered solution lies in the decisions made around it.
+Secure infrastructure and dependable application delivery require more than successful deployment. They require deliberate architectural decisions, appropriate security controls and continuous operational oversight.
 
-These are the principles that guide my implementations.
+These principles guide my engineering implementations.
 
 ### 01. Security by Design
 
-Security should influence architecture from the beginning.
+Security controls should be incorporated into architecture, infrastructure provisioning and application delivery from the outset.
 
-- Least-privilege access.
-- Identity and access management.
-- Secure secrets handling.
-- Network segmentation.
-- Container and dependency security.
-- Infrastructure and pipeline security.
+- Least-privilege access and identity governance.
+- Secure authentication and authorization.
+- Secrets and credential management.
+- Network segmentation and access restrictions.
+- Encryption and secure communication.
+- Infrastructure, application and container security.
+- Continuous security assessment.
 
-### 02. Everything as Code
+### 02. Infrastructure as Code & Configuration Governance
 
-Infrastructure and operational configurations should be version-controlled, reviewable and reproducible.
+Infrastructure should be declarative, version-controlled, reviewable and reproducible.
 
 - Infrastructure as Code.
+- Modular infrastructure architecture.
+- Remote state and state management.
 - Configuration management.
-- Version-controlled deployment workflows.
-- Repeatable environment provisioning.
-- Automated validation.
+- Version-controlled infrastructure changes.
+- Automated validation and deployment.
+- Configuration drift awareness.
 
-### 03. Reliability Engineering
+### 03. Secure Software Delivery
 
-Systems should be designed with failure in mind.
+Security should be integrated into the software delivery lifecycle rather than treated as a final deployment checkpoint.
 
-- Health checks.
-- Monitoring and alerting.
-- Backup and recovery considerations.
-- Fault isolation.
-- Deployment safety.
-- Operational troubleshooting.
+- Static application security testing.
+- Software dependency assessment.
+- Container image vulnerability scanning.
+- Infrastructure as Code security scanning.
+- Secrets detection.
+- CI/CD security controls.
+- Deployment governance.
 
-### 04. Observability First
+### 04. Reliability & Resilience Engineering
 
-Understanding system behaviour should not depend on guessing.
+Infrastructure and application environments should account for component failure, service disruption and recovery requirements.
+
+- High availability and fault isolation.
+- Health checks and readiness validation.
+- Backup and recovery strategies.
+- Failure detection and alerting.
+- Deployment safety and rollback considerations.
+- Capacity and performance management.
+- Incident investigation and continuous improvement.
+
+### 05. Observability & Operational Intelligence
+
+System behaviour should be measurable and diagnosable through reliable operational signals.
 
 - Metrics collection.
 - Centralized logging.
+- Distributed tracing where appropriate.
 - Monitoring dashboards.
-- Alerting.
-- Performance visibility.
+- Alerting and notification.
+- Performance analysis.
 - Operational diagnostics.
 
-### 05. Cost Awareness
+### 06. Cost & Resource Governance
 
-Infrastructure decisions should account for financial sustainability.
+Cloud infrastructure should be designed with financial efficiency and resource accountability in mind.
 
+- Resource tagging and governance.
+- Capacity planning.
 - Resource optimization.
 - Environment lifecycle management.
-- Resource tagging.
-- Capacity planning.
-- Cloud cost visibility.
+- Cloud expenditure visibility.
+- Infrastructure cost awareness.
 
-### 06. Documentation & Knowledge Sharing
+### 07. Technical Documentation & Knowledge Transfer
 
-Engineering knowledge should be transferable.
+Engineering solutions should be understandable, maintainable and reproducible by other engineers.
 
-Every substantial project should aim to document:
+Substantial projects should document:
 
-- Problem statement and objectives.
 - Architecture and design decisions.
-- Prerequisites and dependencies.
-- Implementation procedures.
-- Security considerations.
-- Testing and validation.
-- Troubleshooting.
-- Cleanup and resource destruction.
+- Infrastructure dependencies and prerequisites.
+- Implementation and deployment procedures.
+- Security architecture and controls.
+- Testing and validation procedures.
+- Monitoring and operational considerations.
+- Troubleshooting and failure scenarios.
+- Cleanup and infrastructure decommissioning.
 
 ---
 
-## Security Engineering
+## Security Engineering & DevSecOps
 
-My interest in DevSecOps is driven by the belief that security must be integrated throughout the software delivery lifecycle.
+My security engineering focus is centred on integrating preventive, detective and operational security controls throughout the infrastructure and software delivery lifecycle.
+
+The following illustrates a security-integrated delivery pipeline.
 
 ```mermaid
 flowchart LR
-    A["Source Code"] --> B["Code Analysis"]
-    B --> C["Dependency Scanning"]
-    C --> D["Container Scanning"]
-    D --> E["Infrastructure Security"]
-    E --> F["Secure CI/CD"]
-    F --> G["Deployment"]
-    G --> H["Runtime Monitoring"]
-    H --> I["Audit & Continuous Improvement"]
+    A["Source Code"] --> B["Static Code Analysis"]
+    B --> C["Dependency Assessment"]
+    C --> D["Container Image Scanning"]
+    D --> E["Infrastructure Security Assessment"]
+    E --> F["Secure CI/CD Pipeline"]
+    F --> G["Controlled Deployment"]
+    G --> H["Runtime Security Monitoring"]
+    H --> I["Detection, Response & Improvement"]
 
-    classDef stage fill:#0f172a,stroke:#0ea5e9,color:#fff
-    class A,B,C,D,E,F,G,H,I stage
+    classDef security fill:#0f172a,stroke:#0ea5e9,color:#fff
+    class A,B,C,D,E,F,G,H,I security
 ```
 
-Areas of continued development include:
+Key areas of security engineering interest include:
 
-- Cloud IAM and identity governance.
-- Vulnerability management.
-- Infrastructure security.
-- Security automation.
-- Container security.
-- Policy as Code.
+- Cloud identity and access governance.
+- Infrastructure and workload security.
+- Vulnerability and exposure management.
+- Container and Kubernetes security.
+- Secrets management.
+- Security automation and policy enforcement.
 - Runtime threat detection.
 - Security monitoring and incident response.
+- Compliance-oriented infrastructure controls.
 
 ---
 
-## Currently Building & Exploring
+## Engineering Focus & Technical Development
 
-My current direction is to move beyond isolated technology demonstrations toward integrated infrastructure systems that combine architecture, automation, security and operational management.
+My current engineering priorities are centred on building integrated infrastructure environments and strengthening the operational practices required to manage them effectively.
 
-| Focus Area | Engineering Direction |
+| Focus Area | Engineering Priorities |
 |---|---|
-| AWS Architecture | Highly available and scalable cloud environments |
-| Terraform | Modular and reusable infrastructure |
-| Kubernetes | Production-oriented orchestration and operations |
-| DevSecOps | Security-integrated delivery pipelines |
-| Wazuh | Security monitoring and threat detection |
-| Observability | Metrics, logs, dashboards and alerting |
-| Platform Engineering | Internal developer platforms and reusable workflows |
-| SRE | Reliability, incident management and operational maturity |
+| AWS Architecture | Highly available, scalable and secure cloud infrastructure |
+| Terraform | Modular infrastructure, remote state and automated provisioning |
+| Kubernetes | Cluster operations, workload orchestration and security |
+| DevSecOps | Security-integrated CI/CD and automated security assessment |
+| Wazuh | Security event monitoring, threat detection and endpoint visibility |
+| Observability | Metrics, centralized logs, dashboards and alerting |
+| Platform Engineering | Reusable infrastructure, developer workflows and self-service capabilities |
+| Site Reliability Engineering | Service availability, incident management, recovery and operational maturity |
 
-**The progression I am working toward:**
+**Engineering Progression**
 
-From understanding individual technologies to designing, integrating, operating and continuously improving complete systems.
+The objective is to develop the ability to design, provision, secure, automate and operate complete infrastructure systems rather than treating individual technologies as isolated tools.
 
 ---
 
-## Certifications & Professional Development
+## Professional Development
 
-Continuous learning and professional development are important parts of my engineering journey.
+Continuous professional development is an important part of maintaining technical competence across cloud infrastructure, security and modern software delivery practices.
 
 ### Completed Learning & Credentials
 
@@ -414,45 +436,65 @@ Continuous learning and professional development are important parts of my engin
 - AWS Certified Solutions Architect – Associate.
 - Certified Kubernetes Administrator (CKA).
 
-My broader learning interests include cloud architecture, Kubernetes administration, cloud security, DevOps engineering and professional platform engineering practices.
+Additional areas of professional development include cloud security architecture, cloud infrastructure governance, Kubernetes administration, DevSecOps and platform engineering.
 
 ---
 
-## Engineering Workflow
+## Engineering Methodology
 
-I approach technical projects using a structured workflow designed to encourage quality, consistency and reproducibility.
+I approach engineering projects through a structured lifecycle that emphasizes technical requirements, architectural decisions, implementation quality and operational readiness.
 
 ```mermaid
 flowchart TD
-    A["Problem Identification"] --> B["Requirements & Research"]
-    B --> C["Architecture Design"]
-    C --> D["Implementation"]
+    A["Problem Definition"] --> B["Requirements & Technical Assessment"]
+    B --> C["Architecture & Design"]
+    C --> D["Implementation & Automation"]
     D --> E["Testing & Validation"]
-    E --> F{"Meets Requirements?"}
-    F -- No --> G["Troubleshooting & Refinement"]
+    E --> F{"Acceptance Criteria Met?"}
+    F -- No --> G["Root Cause Analysis & Refinement"]
     G --> D
-    F -- Yes --> H["Security & Operational Review"]
-    H --> I["Documentation"]
-    I --> J["Publish & Maintain"]
+    F -- Yes --> H["Security & Operational Assessment"]
+    H --> I["Technical Documentation"]
+    I --> J["Deployment & Maintenance"]
+    J --> K["Continuous Improvement"]
 ```
 
-A repository should be more than a collection of configuration files.
+A well-engineered repository should communicate more than the commands used to implement a solution.
 
-It should explain the problem, demonstrate the solution and enable another engineer to understand and reproduce the implementation.
+It should establish:
+
+- The engineering problem being addressed.
+- The architecture and reasoning behind the solution.
+- The technologies and infrastructure components involved.
+- The implementation and automation approach.
+- The security and reliability considerations.
+- The testing and validation evidence.
+- The operational procedures and limitations.
+
+My objective is to make engineering implementations understandable, reproducible and technically defensible.
 
 ---
 
-## Where I Am Headed
+## Engineering Direction
 
-My long-term professional direction sits at the intersection of:
+My professional direction is centred on the convergence of:
 
-**Cloud Engineering → DevOps → DevSecOps → Platform Engineering → Site Reliability Engineering → Cloud Architecture.**
+**Cloud Security → DevOps Engineering → DevSecOps → Platform Engineering → Site Reliability Engineering → Cloud Architecture.**
 
-I am particularly interested in engineering environments where infrastructure supports real applications, automation improves delivery, security is fundamental and reliability matters.
+I am particularly interested in engineering environments where infrastructure architecture, security engineering, automation and operational reliability are treated as interconnected responsibilities.
 
-I welcome opportunities to collaborate, learn from experienced engineers, contribute to meaningful technical projects and grow within engineering teams operating modern cloud platforms.
+I value engineering practices that prioritize:
 
-I am open to global, remote and relocation opportunities.
+- Secure and scalable infrastructure architecture.
+- Automation and repeatable delivery processes.
+- Strong identity and access controls.
+- Reliable application and infrastructure operations.
+- Measurable service performance.
+- Continuous improvement and technical accountability.
+
+I welcome opportunities to collaborate with engineering teams, contribute to meaningful infrastructure projects and participate in the design and operation of modern cloud platforms.
+
+**Professional Availability:** Global · Remote · Relocation
 
 ---
 
@@ -474,38 +516,38 @@ I am open to global, remote and relocation opportunities.
 
 ---
 
-## Let's Connect
+## Professional Connections
 
-I am always interested in meaningful conversations around cloud infrastructure, DevOps, DevSecOps, automation, security and engineering innovation.
+I welcome meaningful professional conversations, engineering collaboration and opportunities relating to cloud infrastructure, security engineering, DevOps automation, platform engineering and reliability.
 
-If you are building cloud-native systems, developing infrastructure platforms, working on automation or exploring opportunities for engineering collaboration, let's connect.
+If you are working on modern infrastructure, cloud-native applications, secure software delivery or infrastructure automation, I would be glad to connect.
 
 <div align="center">
 
 <a href="mailto:Chukwuemekapetereze@proton.me">
-  <img src="https://img.shields.io/badge/EMAIL-Contact%20Me-0891b2?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/EMAIL-Professional%20Enquiries-0891b2?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
 </a>
 
 <a href="https://www.linkedin.com/in/chukwuemekapetereze/">
-  <img src="https://img.shields.io/badge/LINKEDIN-Connect-0891b2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LINKEDIN-Professional%20Network-0891b2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
 <a href="https://github.com/Chukwuemeka-Peter-Eze">
-  <img src="https://img.shields.io/badge/GITHUB-Explore%20My%20Work-0891b2?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GITHUB-Engineering%20Repositories-0891b2?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
 <br/><br/>
 
 <a href="https://chukwuemekapetereze.online/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20My%20Website-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website" />
+  <img src="https://img.shields.io/badge/PORTFOLIO-Professional%20Website-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
 </a>
 
 <a href="https://medium.com/@ChukwuemekaPeterEze">
-  <img src="https://img.shields.io/badge/MEDIUM-Technical%20Writing-0891b2?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
+  <img src="https://img.shields.io/badge/MEDIUM-Technical%20Publications-0891b2?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
 </a>
 
 <a href="https://lumpy-bubble-7b0.notion.site/My-DevOps-Knowledge-Base-39846a96f974806792e0cd92dd6bc1e8">
-  <img src="https://img.shields.io/badge/NOTION-Engineering%20Knowledge%20Base-0891b2?style=for-the-badge&logo=notion&logoColor=white" alt="Notion knowledge base" />
+  <img src="https://img.shields.io/badge/NOTION-Technical%20Knowledge%20Base-0891b2?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
 </a>
 
 <br/><br/>
@@ -520,10 +562,10 @@ If you are building cloud-native systems, developing infrastructure platforms, w
 
 <div align="center">
 
-### ENGINEERING WITH PURPOSE. AUTOMATING WITH INTENT. BUILDING FOR SCALE.
+### ENGINEERING SECURE INFRASTRUCTURE. AUTOMATING WITH PRECISION. BUILDING FOR RESILIENCE.
 
-**Cloud Infrastructure | DevOps | DevSecOps | Platform Engineering | Reliability**
+**Cloud Security | DevOps | DevSecOps | Platform Engineering | Site Reliability**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:0369a1,100:020617&height=140&section=footer" width="100%" alt="Portfolio footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:0369a1,100:020617&height=140&section=footer" width="100%" alt="Engineering portfolio footer" />
 
 </div>
