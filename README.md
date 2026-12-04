@@ -10,7 +10,7 @@
 
 I focus on the architecture, provisioning, automation, security and operation of modern cloud infrastructure and application delivery environments.
 
-My engineering interests encompass infrastructure as code, cloud security, container orchestration, CI/CD automation, observability and reliability engineering — bringing these disciplines together to build secure, scalable, maintainable and operationally resilient systems.
+My engineering interests encompass infrastructure as code, cloud security, container orchestration, CI/CD automation, observability and reliability engineering, bringing these disciplines together to build secure, scalable, maintainable and operationally resilient systems.
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Cloud+Architecture+%26+Infrastructure+Engineering;Cloud+Security+%26+Identity+Governance;Infrastructure+as+Code+%26+Automation;Kubernetes+%26+Container+Orchestration;CI%2FCD+%26+DevSecOps+Engineering;Observability+%26+Site+Reliability+Engineering;Platform+Engineering+%26+Infrastructure+Automation" alt="Engineering disciplines and technical focus" />
