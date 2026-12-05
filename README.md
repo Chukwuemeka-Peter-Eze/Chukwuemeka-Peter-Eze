@@ -502,7 +502,7 @@ I welcome opportunities to collaborate with engineering teams, contribute to mea
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Chukwuemeka-Peter-Eze&theme=transparent&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=0EA5E9&sideLabels=94A3B8&dates=94A3B8&cache_bust=1796438900" width="90%" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=Chukwuemeka-Peter-Eze&theme=transparent&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=0EA5E9&sideLabels=94A3B8&dates=94A3B8&cache_bust=1796438900&cache_bust=1796470684" width="90%" alt="GitHub contribution streak" />
 
 <br/><br/>
 
