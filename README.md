@@ -5,13 +5,13 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:06b6d4&height=240&section=header&text=CHUKWUEMEKA%20PETER%20EZE&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=DEVOPS%20ENGINEERING%20%7C%20CLOUD%20INFRASTRUCTURE%20%7C%20CLOUD%20SECURITY%20%7C%20DEVSECOPS%20%7C%20PLATFORM%20ENGINEERING&descAlignY=56&descSize=14&animation=fadeIn" width="100%" alt="Chukwuemeka Peter Eze - DevOps Engineering, Cloud Infrastructure and Cloud Security" />
 </a>
 
-# Engineering Secure Infrastructure. Automating Delivery. Building Resilient Systems.
-
-**DevOps Engineer | Cloud Infrastructure | Cloud Security | DevSecOps | Infrastructure Automation | Platform Engineering**
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=900&lines=Designing+Secure+Cloud+Infrastructure;Automating+Infrastructure+with+Terraform;Building+CI%2FCD+Pipelines;Cloud+Security+%26+DevSecOps;Kubernetes+%26+Platform+Engineering" alt="Animated engineering focus banner" />
 </p>
+
+# Engineering Secure Infrastructure. Automating Delivery. Building Resilient Systems.
+
+**DevOps Engineer | Cloud Infrastructure | Cloud Security | DevSecOps | Infrastructure Automation | Platform Engineering**
 
 I focus on the architecture, provisioning, automation, security and operation of modern cloud infrastructure and application delivery environments.
 
