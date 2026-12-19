@@ -14,7 +14,7 @@ I focus on the architecture, provisioning, automation, security and operation of
 My engineering interests encompass infrastructure as code, cloud security, container orchestration, CI/CD automation, observability and reliability engineering, bringing these disciplines together to build secure, scalable, maintainable and operationally resilient systems.
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Cloud+Architecture+%26+Infrastructure+Engineering;Cloud+Security+%26+Identity+Governance;Infrastructure+as+Code+%26+Automation;Kubernetes+%26+Container+Orchestration;CI%2FCD+%26+DevSecOps+Engineering;Observability+%26+Site+Reliability+Engineering;Platform+Engineering+%26+Infrastructure+Automation" alt="Engineering disciplines and technical focus" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Cloud+Architecture+%26+Infrastructure+Engineering;Cloud+Security+%26+Identity+Governance;Infrastructure+as+Code+%26+Automation;Kubernetes+%26+Container+Orchestration;CI%2FCD+%26+DevSecOps+Engineering;Observability+%26+Site+Reliability+Engineering;Platform+Engineering+%26+Infrastructure+Automation" alt="Engineering disciplines and technical focus" />
 </a>
 
 <br/>
@@ -91,39 +91,22 @@ My engineering practice is organized around the following interconnected technic
 
 ## Infrastructure Engineering Lifecycle
 
-I view infrastructure engineering as an integrated lifecycle spanning architecture, provisioning, configuration, application delivery, security enforcement and operational management.
-
-The following model illustrates how these disciplines interact throughout the infrastructure lifecycle.
+I approach infrastructure as an interconnected lifecycle: architecture, provisioning, configuration, delivery, security and ongoing operations must work together.
 
 ```mermaid
-flowchart TB
-    A["01. ARCHITECTURE & DESIGN<br/>Requirements · Architecture · Capacity · Cost"]
-    B["02. INFRASTRUCTURE PROVISIONING<br/>Cloud Resources · Terraform · Networking"]
-    C["03. CONFIGURATION MANAGEMENT<br/>Linux · Ansible · System Configuration"]
-    D["04. APPLICATION PACKAGING<br/>Docker · Container Registries"]
-    E["05. WORKLOAD ORCHESTRATION<br/>Kubernetes · Helm · Service Discovery"]
-    F["06. CONTINUOUS DELIVERY<br/>CI/CD · Jenkins · GitHub Actions"]
-    G["07. SECURITY ENFORCEMENT<br/>IAM · Secrets · Vulnerability Assessment"]
-    H["08. OBSERVABILITY<br/>Metrics · Logs · Monitoring · Alerting"]
-    I["09. OPERATIONS & RELIABILITY<br/>Incident Response · Recovery · Optimization"]
+flowchart LR
+    A["01 · DESIGN<br/>Architecture · Capacity · Cost"] --> B["02 · PROVISION<br/>AWS · Terraform · Networking"]
+    B --> C["03 · CONFIGURE & BUILD<br/>Linux · Ansible · Docker"]
+    C --> D["04 · DELIVER<br/>Kubernetes · CI/CD"]
+    D --> E["05 · SECURE & OBSERVE<br/>IAM · Scanning · Metrics · Logs"]
+    E --> F["06 · OPERATE & IMPROVE<br/>Reliability · Recovery · Optimization"]
+    F -.->|"Feedback"| A
 
-    A --> B --> C --> D --> E --> F --> G --> H --> I
-    I -.->|"Continuous improvement"| A
-
-    classDef design fill:#0f172a,stroke:#38bdf8,color:#fff
-    classDef infrastructure fill:#172554,stroke:#0ea5e9,color:#fff
-    classDef security fill:#164e63,stroke:#22d3ee,color:#fff
-    classDef operations fill:#0f172a,stroke:#06b6d4,color:#fff
-
-    class A design
-    class B,C,D,E,F infrastructure
-    class G security
-    class H,I operations
+    classDef stage fill:#0f172a,stroke:#0ea5e9,color:#fff
+    class A,B,C,D,E,F stage
 ```
 
-**Engineering Approach**
-
-Architect → Provision → Configure → Build → Integrate → Secure → Deploy → Observe → Operate → Optimize.
+**Engineering lifecycle:** Design → Provision → Configure → Build → Deliver → Secure → Observe → Operate → Improve.
 
 ---
 
@@ -214,22 +197,21 @@ Monitoring and visualization infrastructure using Prometheus and Grafana to esta
 
 The following technologies form the core of my infrastructure engineering, automation, security and operational toolchain.
 
-
 ### Cloud Platforms & Systems
 
 **Primary Cloud Specialization — Amazon Web Services (AWS)**
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=aws" alt="Amazon Web Services (AWS)" width="100" />
+<img src="https://skillicons.dev/icons?i=aws" alt="Amazon Web Services (AWS)" width="90" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/PRIMARY%20SPECIALIZATION-Amazon%20Web%20Services%20(AWS)-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Primary Cloud Specialization" />
+<img src="https://img.shields.io/badge/PRIMARY%20CLOUD%20PLATFORM-Amazon%20Web%20Services%20(AWS)-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS primary cloud platform" />
 
 </div>
 
-My primary area of cloud specialization is **Amazon Web Services (AWS)**, with a focus on cloud architecture, infrastructure provisioning, identity and access management, networking, compute, container services, security, automation and cloud operations.
+My primary cloud specialization is **Amazon Web Services (AWS)**, with a focus on cloud architecture, infrastructure provisioning, identity and access management, networking, compute, container services, security, automation and cloud operations.
 
 **Additional Cloud Platforms**
 
@@ -237,16 +219,10 @@ My primary area of cloud specialization is **Amazon Web Services (AWS)**, with a
 
 <img src="https://skillicons.dev/icons?i=azure,gcp" alt="Microsoft Azure and Google Cloud Platform" />
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/ADDITIONAL%20PLATFORMS-Microsoft%20Azure%20%7C%20Google%20Cloud-64748b?style=for-the-badge" alt="Additional Cloud Platforms" />
-
 </div>
 
-Additional cloud platforms of interest and technical development include:
-
-- **Microsoft Azure:** Cloud infrastructure, identity, compute, networking and platform services.
-- **Google Cloud Platform (GCP):** Cloud infrastructure, compute, networking, Kubernetes and cloud-native services.
+- **Microsoft Azure:** Additional cloud platform for infrastructure, identity, compute, networking and platform services.
+- **Google Cloud Platform (GCP):** Additional cloud platform for infrastructure, compute, networking, Kubernetes and cloud-native services.
 
 **Systems Engineering**
 
@@ -479,36 +455,30 @@ Additional areas of professional development include cloud security architecture
 
 ## Engineering Methodology
 
-I approach engineering projects through a structured lifecycle that emphasizes technical requirements, architectural decisions, implementation quality and operational readiness.
+I use a structured engineering workflow that connects problem definition, architecture, implementation, validation, security and operational readiness.
 
 ```mermaid
-flowchart TD
-    A["Problem Definition"] --> B["Requirements & Technical Assessment"]
-    B --> C["Architecture & Design"]
-    C --> D["Implementation & Automation"]
-    D --> E["Testing & Validation"]
-    E --> F{"Acceptance Criteria Met?"}
-    F -- No --> G["Root Cause Analysis & Refinement"]
-    G --> D
-    F -- Yes --> H["Security & Operational Assessment"]
-    H --> I["Technical Documentation"]
-    I --> J["Deployment & Maintenance"]
-    J --> K["Continuous Improvement"]
+flowchart LR
+    A["01 · DEFINE<br/>Problem · Requirements"] --> B["02 · DESIGN<br/>Architecture · Trade-offs"]
+    B --> C["03 · IMPLEMENT<br/>Infrastructure · Automation"]
+    C --> D["04 · VALIDATE<br/>Testing · Security"]
+    D --> E["05 · RELEASE & OPERATE<br/>Deployment · Monitoring"]
+    E --> F["06 · IMPROVE<br/>Feedback · Documentation"]
+    F -.->|"Continuous improvement"| A
+
+    classDef stage fill:#0f172a,stroke:#0ea5e9,color:#fff
+    class A,B,C,D,E,F stage
 ```
 
-A well-engineered repository should communicate more than the commands used to implement a solution.
+**Engineering quality checks throughout the lifecycle:**
 
-It should establish:
+- Validate requirements and architecture decisions before implementation.
+- Review infrastructure changes, access controls and security implications.
+- Test deployments and verify expected system behaviour.
+- Document operational procedures, limitations and recovery considerations.
+- Use monitoring, feedback and root-cause analysis to guide improvement.
 
-- The engineering problem being addressed.
-- The architecture and reasoning behind the solution.
-- The technologies and infrastructure components involved.
-- The implementation and automation approach.
-- The security and reliability considerations.
-- The testing and validation evidence.
-- The operational procedures and limitations.
-
-My objective is to make engineering implementations understandable, reproducible and technically defensible.
+A well-engineered repository should explain the problem, architecture, implementation, security considerations, validation evidence and operational approach—not simply list commands or tools.
 
 ---
 
@@ -539,15 +509,15 @@ I welcome opportunities to collaborate with engineering teams, contribute to mea
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Chukwuemeka-Peter-Eze&theme=transparent&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=0EA5E9&sideLabels=94A3B8&dates=94A3B8&cache_bust=1796438900&cache_bust=1796470684&cache_bust=1796501025&cache_bust=1796522972&cache_bust=1796556776&cache_bust=1796587408&cache_bust=1796610008&cache_bust=1796647952&cache_bust=1796702717&cache_bust=1796752370&cache_bust=1796786806&cache_bust=1796847274&cache_bust=1796894150&cache_bust=1796967127&cache_bust=1797030098&cache_bust=1797084465&cache_bust=1797141095&cache_bust=1797195883&cache_bust=1797253736&cache_bust=1797335607&cache_bust=1797399752&cache_bust=1797439904&cache_bust=1797465080&cache_bust=1797484106&cache_bust=1797511090&cache_bust=1797536139&cache_bust=1797553076&cache_bust=1797585395&cache_bust=1797615012&cache_bust=1797630144&cache_bust=1797654518" width="90%" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=Chukwuemeka-Peter-Eze&theme=transparent&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=0EA5E9&sideLabels=94A3B8&dates=94A3B8" width="65%" alt="GitHub contribution streak" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Chukwuemeka-Peter-Eze&bg_color=020617&color=94A3B8&line=0EA5E9&point=38BDF8&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Chukwuemeka-Peter-Eze&bg_color=020617&color=94A3B8&line=0EA5E9&point=38BDF8&area=true&hide_border=true" width="85%" alt="GitHub contribution activity graph" />
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/Chukwuemeka-Peter-Eze/Chukwuemeka-Peter-Eze/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution animation" />
+<img src="https://raw.githubusercontent.com/Chukwuemeka-Peter-Eze/Chukwuemeka-Peter-Eze/output/github-contribution-grid-snake.svg" width="80%" alt="GitHub contribution animation" />
 
 </div>
 
