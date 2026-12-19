@@ -9,11 +9,13 @@
 
 **DevOps Engineer | Cloud Infrastructure | Cloud Security | DevSecOps | Infrastructure Automation | Platform Engineering**
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=900&lines=Designing+Secure+Cloud+Infrastructure;Automating+Infrastructure+with+Terraform;Building+CI%2FCD+Pipelines;Cloud+Security+%26+DevSecOps;Kubernetes+%26+Platform+Engineering" alt="Animated engineering focus banner" />
+</p>
+
 I focus on the architecture, provisioning, automation, security and operation of modern cloud infrastructure and application delivery environments.
 
 My engineering interests encompass infrastructure as code, cloud security, container orchestration, CI/CD automation, observability and reliability engineering, bringing these disciplines together to build secure, scalable, maintainable and operationally resilient systems.
-
-<p><strong>AWS-FIRST CLOUD ENGINEERING · INFRASTRUCTURE AS CODE · KUBERNETES · CI/CD · CLOUD SECURITY</strong></p>
 
 <a href="https://github.com/Chukwuemeka-Peter-Eze?tab=repositories">
   <img src="https://img.shields.io/badge/ENGINEERING%20PORTFOLIO-GitHub%20Repositories-0891b2?style=for-the-badge&logo=github&logoColor=white" alt="Engineering portfolio" />
@@ -128,6 +130,7 @@ Monitoring and visualization infrastructure using Prometheus and Grafana to esta
 - Grafana dashboards and visualization.
 - Alerting and operational visibility.
 - Infrastructure health monitoring.
+
 
 ---
 
@@ -333,7 +336,18 @@ Cloud infrastructure should be designed with financial efficiency and resource a
 - Cloud expenditure visibility.
 - Infrastructure cost awareness.
 
-### 07. Technical Documentation & Knowledge Transfer
+### 07. Compliance-Aware Architecture
+
+I consider applicable security, privacy and regulatory requirements during system design, and aim to implement technical controls that support compliance assessments where relevant.
+
+Areas I pay attention to include:
+- **PCI DSS:** Network segmentation, restricted access, encryption, vulnerability management, logging and protection of payment-card data environments.
+- **HIPAA:** Safeguards for electronic protected health information (ePHI), including access control, audit controls, integrity, transmission security and appropriate risk management.
+- **GDPR:** Privacy and data-protection considerations such as data minimization, purpose limitation, access governance, retention, security of processing and support for data-subject rights.
+
+These are compliance-aware engineering considerations—not a claim that every project or environment is certified or compliant. Actual compliance depends on the system's scope, operating context, documented processes, evidence and appropriate assessment.
+
+### 08. Technical Documentation & Knowledge Transfer
 
 Engineering solutions should be understandable, maintainable and reproducible by other engineers.
 
@@ -381,7 +395,7 @@ Key areas of security engineering interest include:
 - Security automation and policy enforcement.
 - Runtime threat detection.
 - Security monitoring and incident response.
-- Compliance-oriented infrastructure controls.
+- Compliance-aware architecture and controls aligned with applicable requirements, including PCI DSS, HIPAA and GDPR where relevant.
 
 ---
 
