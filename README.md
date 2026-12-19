@@ -11,8 +11,6 @@
 
 # Engineering Secure Infrastructure. Automating Delivery. Building Resilient Systems.
 
-**DevOps Engineer | Cloud Infrastructure | Cloud Security | DevSecOps | Infrastructure Automation | Platform Engineering**
-
 I focus on the architecture, provisioning, automation, security and operation of modern cloud infrastructure and application delivery environments.
 
 My engineering interests encompass infrastructure as code, cloud security, container orchestration, CI/CD automation, observability and reliability engineering, bringing these disciplines together to build secure, scalable, maintainable and operationally resilient systems.
