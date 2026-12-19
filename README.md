@@ -482,7 +482,7 @@ I am interested in engineering teams that value secure architecture, automation,
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Chukwuemeka-Peter-Eze&theme=transparent&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=0EA5E9&sideLabels=94A3B8&dates=94A3B8&cache_bust=1797680444" width="52%" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=Chukwuemeka-Peter-Eze&theme=transparent&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=0EA5E9&sideLabels=94A3B8&dates=94A3B8&cache_bust=1797680444&cache_bust=1797698613" width="52%" alt="GitHub contribution streak" />
 
 <br/><br/>
 
