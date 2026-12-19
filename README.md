@@ -1,51 +1,32 @@
- <div align="center">
-
-<a href="https://github.com/Chukwuemeka-Peter-Eze">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:06b6d4&height=240&section=header&text=CHUKWUEMEKA%20PETER%20EZE&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=CLOUD%20SECURITY%20%7C%20DEVOPS%20%7C%20DEVSECOPS%20%7C%20PLATFORM%20ENGINEERING&descAlignY=56&descSize=14&animation=fadeIn" width="100%" alt="Chukwuemeka Peter Eze - Cloud Security and DevOps Engineering" />
-</a>
+Chukwuemeka Peter Eze - DevOps Engineering, Cloud Infrastructure and Cloud Security
 
 # Engineering Secure Infrastructure. Automating Delivery. Building Resilient Systems.
 
-**Cloud Security & DevOps Engineer | Cloud Infrastructure | DevSecOps | Infrastructure Automation | Platform Engineering**
+**DevOps Engineer | Cloud Infrastructure | Cloud Security | DevSecOps | Infrastructure Automation | Platform Engineering**
 
 I focus on the architecture, provisioning, automation, security and operation of modern cloud infrastructure and application delivery environments.
 
 My engineering interests encompass infrastructure as code, cloud security, container orchestration, CI/CD automation, observability and reliability engineering, bringing these disciplines together to build secure, scalable, maintainable and operationally resilient systems.
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Cloud+Architecture+%26+Infrastructure+Engineering;Cloud+Security+%26+Identity+Governance;Infrastructure+as+Code+%26+Automation;Kubernetes+%26+Container+Orchestration;CI%2FCD+%26+DevSecOps+Engineering;Observability+%26+Site+Reliability+Engineering;Platform+Engineering+%26+Infrastructure+Automation" alt="Engineering disciplines and technical focus" />
-</a>
+Engineering disciplines and technical focus
 
-<br/>
+Profile views
 
-<a href="https://github.com/Chukwuemeka-Peter-Eze">
-  <img src="https://komarev.com/ghpvc/?username=Chukwuemeka-Peter-Eze&label=PROFILE%20VIEWS&color=0891b2&style=for-the-badge" alt="Profile views" />
-</a>
-<a href="https://github.com/Chukwuemeka-Peter-Eze?tab=followers">
-  <img src="https://img.shields.io/github/followers/Chukwuemeka-Peter-Eze?label=FOLLOWERS&style=for-the-badge&color=0891b2" alt="GitHub followers" />
-</a>
-<a href="https://github.com/Chukwuemeka-Peter-Eze?tab=repositories">
-  <img src="https://img.shields.io/badge/FOCUS-Cloud%20Security%20%26%20DevOps-0891b2?style=for-the-badge" alt="Engineering focus" />
-</a>
-<a href="mailto:Chukwuemekapetereze@proton.me">
-  <img src="https://img.shields.io/badge/OPEN%20TO-Professional%20Opportunities-0891b2?style=for-the-badge" alt="Professional opportunities" />
-</a>
+GitHub followers
 
-</div>
+Engineering focus
+
+Professional opportunities
 
 ---
 
-<div align="center">
-
-[PROFILE](#professional-profile) · [CAPABILITIES](#core-engineering-domains) · [ARCHITECTURE](#infrastructure-engineering-lifecycle) · [PROJECTS](#selected-engineering-projects) · [TECHNOLOGIES](#technology-stack) · [SECURITY](#security--reliability-principles) · [DEVELOPMENT](#professional-development) · [CONNECT](#professional-connections)
-
-</div>
+PROFILE · CAPABILITIES · ARCHITECTURE · PROJECTS · TECHNOLOGIES · SECURITY · DEVELOPMENT · CONNECT
 
 ---
 
 ## Professional Profile
 
-I am **Chukwuemeka Peter Eze**, a Cloud Security & DevOps Engineer focused on cloud infrastructure, infrastructure automation, secure application delivery and modern infrastructure operations.
+I am **Chukwuemeka Peter Eze**, a DevOps Engineer focused on cloud infrastructure, infrastructure automation, cloud security, secure application delivery and modern infrastructure operations.
 
 My engineering focus is centred on the systems and processes that enable organizations to provision infrastructure, deploy applications, enforce security controls, monitor workloads and maintain reliable technology environments.
 
@@ -72,7 +53,7 @@ To engineer secure, automated and resilient infrastructure environments where ar
 My engineering practice is organized around the following interconnected technical disciplines.
 
 | Engineering Domain | Technical Scope |
-|---|---|
+| --- | --- |
 | Cloud Infrastructure & Architecture | Cloud architecture, compute, networking, storage, IAM, governance and resource management |
 | Cloud Security | Identity governance, least privilege, network security, encryption, security monitoring and compliance controls |
 | Infrastructure as Code | Terraform, reusable modules, remote state, infrastructure provisioning and configuration management |
@@ -134,22 +115,24 @@ The objective is to demonstrate not just familiarity with individual technologie
 
 ### 01. Infrastructure Engineering & Automation
 
-**[Terraform Complete CI/CD](https://github.com/Chukwuemeka-Peter-Eze/Terraform-complete-cicd)**
+**Terraform Complete CI/CD**
 
 Infrastructure provisioning and delivery automation using Terraform and CI/CD workflows.
 
 **Engineering Focus:**
+
 - Declarative infrastructure provisioning.
 - Reusable infrastructure definitions.
 - Terraform state management.
 - Infrastructure validation and deployment workflows.
 - Infrastructure lifecycle management.
 
-**[Ansible + Terraform Integration](https://github.com/Chukwuemeka-Peter-Eze/Ansible-terraform-integration)**
+**Ansible + Terraform Integration**
 
 Integration of infrastructure provisioning and configuration management to establish repeatable environment deployment workflows.
 
 **Engineering Focus:**
+
 - Infrastructure provisioning with Terraform.
 - Configuration management with Ansible.
 - Infrastructure orchestration.
@@ -158,11 +141,12 @@ Integration of infrastructure provisioning and configuration management to estab
 
 ### 02. Container Engineering & Orchestration
 
-**[Kubernetes Microservices](https://github.com/Chukwuemeka-Peter-Eze/Kubernetes-microservices-production)**
+**Kubernetes Microservices**
 
 Containerized application deployment and orchestration using Kubernetes, with emphasis on workload management and distributed application architecture.
 
 **Engineering Focus:**
+
 - Kubernetes workload controllers.
 - Services and application networking.
 - ConfigMaps and Secrets.
@@ -170,11 +154,12 @@ Containerized application deployment and orchestration using Kubernetes, with em
 - Helm-based application deployment.
 - Application configuration and lifecycle management.
 
-**[AWS ECR + Docker Registry](https://github.com/Chukwuemeka-Peter-Eze/Aws-ecr-docker-registry)**
+**AWS ECR + Docker Registry**
 
 Container image management and registry integration using Amazon Elastic Container Registry.
 
 **Engineering Focus:**
+
 - Container image construction and tagging.
 - Amazon ECR integration.
 - IAM-based registry access.
@@ -183,11 +168,12 @@ Container image management and registry integration using Amazon Elastic Contain
 
 ### 03. Continuous Integration & Cloud Delivery
 
-**[AWS + Jenkins CI/CD Pipeline](https://github.com/Chukwuemeka-Peter-Eze/Aws-jenkins-cicd-pipeline)**
+**AWS + Jenkins CI/CD Pipeline**
 
 Automated application integration and delivery workflows using Jenkins and AWS infrastructure.
 
 **Engineering Focus:**
+
 - Continuous Integration pipelines.
 - Build and deployment automation.
 - AWS service integration.
@@ -196,11 +182,12 @@ Automated application integration and delivery workflows using Jenkins and AWS i
 
 ### 04. Observability & Infrastructure Monitoring
 
-**[Prometheus Monitoring Stack](https://github.com/Chukwuemeka-Peter-Eze/Prometheus-monitoring-stack)**
+**Prometheus Monitoring Stack**
 
 Monitoring and visualization infrastructure using Prometheus and Grafana to establish visibility into system and application performance.
 
 **Engineering Focus:**
+
 - Metrics collection and monitoring architecture.
 - Prometheus configuration.
 - Grafana dashboards and visualization.
@@ -215,51 +202,27 @@ The following technologies form the core of my infrastructure engineering, autom
 
 ### Cloud Platforms & Systems
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp,linux" alt="AWS, Azure, Google Cloud and Linux" />
-
-</div>
+AWS, Azure, Google Cloud and Linux
 
 ### Infrastructure as Code & Automation
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=terraform,ansible,bash,python" alt="Terraform, Ansible, Bash and Python" />
-
-</div>
+Terraform, Ansible, Bash and Python
 
 ### Containers & Orchestration
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes" alt="Docker and Kubernetes" />
-
-</div>
+Docker and Kubernetes
 
 ### CI/CD & Version Control
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=jenkins,githubactions,git,github" alt="Jenkins, GitHub Actions, Git and GitHub" />
-
-</div>
+Jenkins, GitHub Actions, Git and GitHub
 
 ### Monitoring & Observability
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Prometheus and Grafana" />
-
-</div>
+Prometheus and Grafana
 
 ### Application & Supporting Technologies
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=nodejs,java,python,mysql,nginx" alt="Node.js, Java, Python, MySQL and Nginx" />
-
-</div>
+Node.js, Java, Python, MySQL and Nginx
 
 ---
 
@@ -397,7 +360,7 @@ Key areas of security engineering interest include:
 My current engineering priorities are centred on building integrated infrastructure environments and strengthening the operational practices required to manage them effectively.
 
 | Focus Area | Engineering Priorities |
-|---|---|
+| --- | --- |
 | AWS Architecture | Highly available, scalable and secure cloud infrastructure |
 | Terraform | Modular infrastructure, remote state and automated provisioning |
 | Kubernetes | Cluster operations, workload orchestration and security |
@@ -419,17 +382,9 @@ Continuous professional development is an important part of maintaining technica
 
 ### Completed Learning & Credentials
 
-<div align="center">
+TechWorld with Nana DevOps Bootcamp
 
-<a href="https://github.com/Chukwuemeka-Peter-Eze/Chukwuemeka-Peter-Eze/blob/main/assets/certificates/techworld-with-nana-devops-bootcamp.png">
-  <img src="https://img.shields.io/badge/TECHWORLD%20WITH%20NANA-DEVOPS%20BOOTCAMP-0e7490?style=for-the-badge&logo=googleclassroom&logoColor=white" alt="TechWorld with Nana DevOps Bootcamp" />
-</a>
-
-<a href="https://github.com/Chukwuemeka-Peter-Eze/Chukwuemeka-Peter-Eze/blob/main/assets/certificates/digital-witch-cloud-security-devops.png">
-  <img src="https://img.shields.io/badge/DIGITAL%20WITCH%20SUPPORT%20COMMUNITY-CLOUD%20SECURITY%20%26%20DEVOPS-0e7490?style=for-the-badge&logo=cloudsmith&logoColor=white" alt="Digital Witch Support Community Cloud Security and DevOps" />
-</a>
-
-</div>
+Digital Witch Support Community Cloud Security and DevOps
 
 ### Current Certification Priorities
 
@@ -479,7 +434,7 @@ My objective is to make engineering implementations understandable, reproducible
 
 My professional direction is centred on the convergence of:
 
-**Cloud Security → DevOps Engineering → DevSecOps → Platform Engineering → Site Reliability Engineering → Cloud Architecture.**
+**DevOps Engineering → Cloud Infrastructure → Cloud Security → DevSecOps → Platform Engineering → Site Reliability Engineering → Cloud Architecture.**
 
 I am particularly interested in engineering environments where infrastructure architecture, security engineering, automation and operational reliability are treated as interconnected responsibilities.
 
@@ -500,19 +455,11 @@ I welcome opportunities to collaborate with engineering teams, contribute to mea
 
 ## GitHub Activity
 
-<div align="center">
+GitHub contribution streak
 
-<img src="https://streak-stats.demolab.com?user=Chukwuemeka-Peter-Eze&theme=transparent&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=0EA5E9&sideLabels=94A3B8&dates=94A3B8&cache_bust=1796438900&cache_bust=1796470684&cache_bust=1796501025&cache_bust=1796522972&cache_bust=1796556776&cache_bust=1796587408&cache_bust=1796610008&cache_bust=1796647952&cache_bust=1796702717&cache_bust=1796752370&cache_bust=1796786806&cache_bust=1796847274&cache_bust=1796894150&cache_bust=1796967127&cache_bust=1797030098&cache_bust=1797084465&cache_bust=1797141095&cache_bust=1797195883&cache_bust=1797253736&cache_bust=1797335607&cache_bust=1797399752&cache_bust=1797439904&cache_bust=1797465080&cache_bust=1797484106&cache_bust=1797511090&cache_bust=1797536139&cache_bust=1797553076&cache_bust=1797585395&cache_bust=1797615012&cache_bust=1797630144&cache_bust=1797654518" width="90%" alt="GitHub contribution streak" />
+GitHub contribution activity graph
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Chukwuemeka-Peter-Eze&bg_color=020617&color=94A3B8&line=0EA5E9&point=38BDF8&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/Chukwuemeka-Peter-Eze/Chukwuemeka-Peter-Eze/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution animation" />
-
-</div>
+GitHub contribution animation
 
 ---
 
@@ -522,50 +469,26 @@ I welcome meaningful professional conversations, engineering collaboration and o
 
 If you are working on modern infrastructure, cloud-native applications, secure software delivery or infrastructure automation, I would be glad to connect.
 
-<div align="center">
+Email
 
-<a href="mailto:Chukwuemekapetereze@proton.me">
-  <img src="https://img.shields.io/badge/EMAIL-Professional%20Enquiries-0891b2?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
-</a>
+LinkedIn
 
-<a href="https://www.linkedin.com/in/chukwuemekapetereze/">
-  <img src="https://img.shields.io/badge/LINKEDIN-Professional%20Network-0891b2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
+GitHub
 
-<a href="https://github.com/Chukwuemeka-Peter-Eze">
-  <img src="https://img.shields.io/badge/GITHUB-Engineering%20Repositories-0891b2?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
+Portfolio
 
-<br/><br/>
+Medium
 
-<a href="https://chukwuemekapetereze.online/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-Professional%20Website-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-</a>
-
-<a href="https://medium.com/@ChukwuemekaPeterEze">
-  <img src="https://img.shields.io/badge/MEDIUM-Technical%20Publications-0891b2?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
-</a>
-
-<a href="https://lumpy-bubble-7b0.notion.site/My-DevOps-Knowledge-Base-39846a96f974806792e0cd92dd6bc1e8">
-  <img src="https://img.shields.io/badge/NOTION-Technical%20Knowledge%20Base-0891b2?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
-</a>
-
-<br/><br/>
+Notion
 
 **Location:** Nigeria
 
 **Availability:** Global · Remote · Relocation
 
-</div>
-
 ---
-
-<div align="center">
 
 ### ENGINEERING SECURE INFRASTRUCTURE. AUTOMATING WITH PRECISION. BUILDING FOR RESILIENCE.
 
-**Cloud Security | DevOps | DevSecOps | Platform Engineering | Site Reliability**
+**DevOps Engineering | Cloud Infrastructure | Cloud Security | DevSecOps | Platform Engineering | Site Reliability**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:0369a1,100:020617&height=140&section=footer" width="100%" alt="Engineering portfolio footer" />
-
-</div>
+Engineering portfolio footer
