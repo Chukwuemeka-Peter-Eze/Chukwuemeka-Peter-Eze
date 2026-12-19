@@ -214,13 +214,49 @@ Monitoring and visualization infrastructure using Prometheus and Grafana to esta
 
 The following technologies form the core of my infrastructure engineering, automation, security and operational toolchain.
 
+
 ### Cloud Platforms & Systems
+
+**Primary Cloud Specialization — Amazon Web Services (AWS)**
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp,linux" alt="AWS, Azure, Google Cloud and Linux" />
+<img src="https://skillicons.dev/icons?i=aws" alt="Amazon Web Services (AWS)" width="100" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/PRIMARY%20SPECIALIZATION-Amazon%20Web%20Services%20(AWS)-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Primary Cloud Specialization" />
 
 </div>
+
+My primary area of cloud specialization is **Amazon Web Services (AWS)**, with a focus on cloud architecture, infrastructure provisioning, identity and access management, networking, compute, container services, security, automation and cloud operations.
+
+**Additional Cloud Platforms**
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=azure,gcp" alt="Microsoft Azure and Google Cloud Platform" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/ADDITIONAL%20PLATFORMS-Microsoft%20Azure%20%7C%20Google%20Cloud-64748b?style=for-the-badge" alt="Additional Cloud Platforms" />
+
+</div>
+
+Additional cloud platforms of interest and technical development include:
+
+- **Microsoft Azure:** Cloud infrastructure, identity, compute, networking and platform services.
+- **Google Cloud Platform (GCP):** Cloud infrastructure, compute, networking, Kubernetes and cloud-native services.
+
+**Systems Engineering**
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=linux" alt="Linux" />
+
+</div>
+
+Linux administration, system configuration, shell scripting, infrastructure troubleshooting and server operations.
 
 ### Infrastructure as Code & Automation
 
