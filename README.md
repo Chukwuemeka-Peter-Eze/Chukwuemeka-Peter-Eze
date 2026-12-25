@@ -482,7 +482,7 @@ I am interested in engineering teams that value secure architecture, automation,
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Chukwuemeka-Peter-Eze&theme=transparent&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=0EA5E9&sideLabels=94A3B8&dates=94A3B8&cache_bust=1797680444&cache_bust=1797698613&cache_bust=1797713956&cache_bust=1797724157&cache_bust=1797739921&cache_bust=1797767301&cache_bust=1797786007&cache_bust=1797801317&cache_bust=1797828163&cache_bust=1797863780&cache_bust=1797891944&cache_bust=1797919106&cache_bust=1797947454&cache_bust=1797972221&cache_bust=1797988066&cache_bust=1798018868&cache_bust=1798051734&cache_bust=1798074861&cache_bust=1798106238&cache_bust=1798136878" width="52%" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=Chukwuemeka-Peter-Eze&theme=transparent&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=0EA5E9&sideLabels=94A3B8&dates=94A3B8&cache_bust=1797680444&cache_bust=1797698613&cache_bust=1797713956&cache_bust=1797724157&cache_bust=1797739921&cache_bust=1797767301&cache_bust=1797786007&cache_bust=1797801317&cache_bust=1797828163&cache_bust=1797863780&cache_bust=1797891944&cache_bust=1797919106&cache_bust=1797947454&cache_bust=1797972221&cache_bust=1797988066&cache_bust=1798018868&cache_bust=1798051734&cache_bust=1798074861&cache_bust=1798106238&cache_bust=1798136878&cache_bust=1798160924" width="52%" alt="GitHub contribution streak" />
 
 <br/><br/>
 
